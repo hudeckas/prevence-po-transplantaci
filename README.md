@@ -4,4 +4,4 @@ Informace pro pacienty po transplantaci orgánu o prevenci nádorů: očkování
 
 Připravila MUDr. Soňa Hudecová. Informace slouží ke vzdělávání a nenahrazují konzultaci s lékařem.
 
-Web: https://sonicaopica.github.io/prevence-po-transplantaci/
+Web: https://hudeckas.github.io/prevence-po-transplantaci/
