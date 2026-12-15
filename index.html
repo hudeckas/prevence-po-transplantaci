@@ -96,7 +96,12 @@ td:first-child{font-weight:700}
 .pgroup h3{color:var(--coralink);margin-bottom:2px}
 .pnote{font-size:14px;color:var(--muted);margin-bottom:6px}
 .plan label{display:flex;gap:12px;align-items:center;min-height:44px;padding:4px 0;cursor:pointer;font-size:16px}
-.plan input{width:22px;height:22px;accent-color:var(--wine2);flex:none}
+.plan input{appearance:none;-webkit-appearance:none;width:26px;height:26px;border:2.5px solid var(--coral);border-radius:7px;background:#fff;flex:none;display:grid;place-content:center;cursor:pointer;margin:0}
+.plan input::after{content:"";width:12px;height:7px;border-left:3px solid #fff;border-bottom:3px solid #fff;transform:rotate(-45deg) translate(1px,-1px);opacity:0}
+.plan input:checked{background:var(--coral)}.plan input:checked::after{opacity:1}
+.plan input:focus-visible{outline:3px solid var(--coralink);outline-offset:2px}
+.plan label{border-radius:10px;padding:4px 8px;margin-inline:-8px}.plan label:hover{background:var(--blush)}
+.planhead{margin-top:28px;color:var(--ink)}
 .plan label:has(input:checked) span{text-decoration:line-through;color:var(--muted)}
 .planbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
 .planbar button{min-height:44px;padding:0 4px;border:0;background:none;color:var(--coralink);text-decoration:underline;text-underline-offset:4px;font:inherit;font-weight:600;cursor:pointer}
@@ -267,7 +272,7 @@ tr.f td,tr.f{background:#f1e9f7}tr.m td,tr.m{background:#e6eef8}
     <div class="wrap cols3">
       <div>
         <h3>Proč to tak je</h3>
-        <p>Léky proti odhojení oslabují imunitu, která běžně ničí poškozené buňky a drží na uzdě některé viry. Výskyt některých nádorů proto souvisí s viry: například lymfomy s virem Epsteina-Barrové (EBV), nádory konečníku, pohlavních orgánů a krku s HPV, rakovina jater s hepatitidou B a C a některé nádory močového měchýře pravděpodobně s BKV.</p><p>Účinek těchto léků může dále zesílit hlavně pokračující kouření, ale také obezita, nadměrné pití alkoholu, další chronická onemocnění a celkový zdravotní stav.</p>
+        <p>Léky proti odhojení oslabují imunitu, která běžně ničí poškozené buňky a drží na uzdě některé viry. Výskyt některých nádorů proto souvisí s viry: například lymfomy s virem Epsteina-Barrové (EBV), nádory konečníku, pohlavních orgánů a krku s HPV, rakovina jater s hepatitidou B a C.</p><p>Účinek těchto léků může dále zesílit hlavně pokračující kouření, ale také obezita, nadměrné pití alkoholu, další chronická onemocnění a celkový zdravotní stav.</p>
       </div>
       <div>
         <h3>Kdy riziko hrozí</h3>
@@ -372,6 +377,8 @@ tr.f td,tr.f{background:#f1e9f7}tr.m td,tr.m{background:#e6eef8}
         <p class="caltip" aria-live="polite">Najeďte myší na řádek a uvidíte, proč a jak často.</p>
       </div>
       </div>
+      <h3 class="planhead">Odškrtněte si, co už máte hotové</h3>
+      <p class="note" style="margin:0">Klikněte na políčko nebo na text. Zaškrtnutí se uloží jen ve vašem prohlížeči.</p>
       <div class="plan" id="planlist"></div>
       <div class="planbar"><button type="button" id="reset">Začít znovu</button><span id="count" aria-live="polite"></span></div>
     </div>
