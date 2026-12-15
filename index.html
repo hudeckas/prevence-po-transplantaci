@@ -196,6 +196,19 @@ footer a{color:var(--blush);text-decoration:underline}
 .syms.syms3 svg.sym{width:48px;height:48px;flex:none}
 .syms.syms3 p{font-weight:500;font-size:16px;line-height:1.35}
 .alert h3+p{margin-top:4px}
+.kick{display:block;font-family:Manrope,system-ui,sans-serif;font-weight:700;font-size:15px;color:var(--coralink);margin-bottom:6px}
+.figs small a.cite{color:inherit;text-decoration:underline dotted;text-underline-offset:3px}
+.figs small a.cite:hover,.figs small a.cite:focus-visible{color:var(--coralink);text-decoration-style:solid}
+tr.f td,tr.f{background:#f1e9f7}tr.m td,tr.m{background:#e6eef8}
+.sexkey{font-size:14px;color:var(--muted);margin-top:10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.sexkey .sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:middle}.sw.f{background:#e3d2ef;margin-left:0}.sw.m{background:#cddcf0;margin-left:12px}
+.organs .more{font-size:15px}
+.vid{margin-top:10px}.vid a.vbtn{display:inline-flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:var(--coralink)}
+.vid a.vbtn::before{content:"";width:34px;height:34px;flex:none;border-radius:50%;background:var(--coral) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Cpath d='M13 10l11 7-11 7z' fill='%23fff'/%3E%3C/svg%3E") center/100% no-repeat}
+.vid a.vbtn:hover span{text-decoration:underline}
+.vid iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;display:block;margin-top:8px}
+.centers{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:10px 28px;margin:14px 0 0;padding:0;list-style:none}
+.centers a{font-weight:700}
 </style>
 </head>
 <body>
@@ -228,9 +241,9 @@ footer a{color:var(--blush);text-decoration:underline}
       </div>
       <div class="heroright">
         <nav class="areas" aria-label="Tři oblasti prevence">
-        <a class="area" href="#prohlidky"><span class="n"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg></span><span><b>Prevence a screeningy</b><small>Pravidelné prohlídky a na co si dát pozor</small></span></a>
-        <a class="area" href="#kazdy-den"><span class="n"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="4.5" r="2"/><path d="M12 9l-3 5 4 2-1.5 5"/><path d="M9 14l-4 1"/><path d="M12 9l4 3 3-.5"/></svg></span><span><b>Životní styl</b><small>Nekouřit, chránit kůži, méně alkoholu, pohyb</small></span></a>
-        <a class="area" href="#ockovani"><span class="n"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l4 4"/><path d="M19 5l-9.5 9.5"/><path d="M14.5 6.5l3 3"/><path d="M8 11l5 5-3 3H5v-5z"/><path d="M5 19l-2 2"/></svg></span><span><b>Očkování</b><small>HPV, hepatitida B a další, i pro vaše blízké</small></span></a>
+        <a class="area" href="#screening"><span class="n"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg></span><span><b>Screening a prevence</b><small>Pravidelné prohlídky a na co si dát pozor</small></span></a>
+        <a class="area" href="#styl"><span class="n"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="4.5" r="2"/><path d="M12 9l-3 5 4 2-1.5 5"/><path d="M9 14l-4 1"/><path d="M12 9l4 3 3-.5"/></svg></span><span><b>Zdravý životní styl</b><small>Nekouřit, chránit kůži, méně alkoholu, pohyb</small></span></a>
+        <a class="area" href="#infekce"><span class="n"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l4 4"/><path d="M19 5l-9.5 9.5"/><path d="M14.5 6.5l3 3"/><path d="M8 11l5 5-3 3H5v-5z"/><path d="M5 19l-2 2"/></svg></span><span><b>Prevence chronických infekcí</b><small>Očkování proti HPV, hepatitidě B a další, i pro vaše blízké</small></span></a>
       </nav>
       </div>
     </div>
@@ -239,12 +252,12 @@ footer a{color:var(--blush);text-decoration:underline}
   <section class="band soft">
     <div class="wrap">
       <h2>Proč na prevenci záleží</h2>
-      <p class="lead">Riziko je vyšší, ale rozložené nerovnoměrně: nejvíc se týká kůže a nádorů souvisejících s viry. Vyšší riziko neznamená jistotu.</p>
+      <p class="lead">Pacienti po transplantaci solidních orgánů, kteří užívají léky na potlačení imunity, mají výrazně vyšší riziko nádorů. Vyšší riziko ale neznamená jistotu.</p>
       <div class="figs">
-        <div><b>≈ 2×</b><span>vyšší celkové riziko nádorů než v běžné populaci</span><small>Engels a kol., JAMA 2011</small></div>
-        <div><b>≈ 20–50×</b><span>častější spinocelulární karcinom kůže, nejčastější nádor po transplantaci</span><small>Rizvi a kol., JAMA Dermatol 2017</small></div>
-        <div><b>≈ 2×</b><span>vyšší riziko nádorů způsobených HPV</span><small>Meglic a kol., JAMA Netw Open 2026</small></div>
-        <div><b>≈ 9 %</b><span>příjemců onemocní nádorem do 10 let po transplantaci</span><small>registr UNOS, 2026</small></div>
+        <div><b>≈ 2×</b><span>vyšší celkové riziko nádorů než v běžné populaci</span><small><a class="cite" href="https://doi.org/10.1001/jama.2011.1592">Engels et al., JAMA 2011</a></small></div>
+        <div><b>≈ 20–50×</b><span>častější spinocelulární karcinom kůže, nejčastější nádor po transplantaci</span><small><a class="cite" href="https://doi.org/10.1001/jamadermatol.2017.2984">Rizvi et al., JAMA Dermatol 2017</a></small></div>
+        <div><b>≈ 2×</b><span>vyšší riziko nádorů způsobených HPV</span><small><a class="cite" href="https://doi.org/10.1001/jamanetworkopen.2026.20512">Meglic et al., JAMA Netw Open 2026</a></small></div>
+        <div><b>≈ 9 %</b><span>příjemců onemocní nádorem do 10 let po transplantaci</span><small><a class="cite" href="https://doi.org/10.1001/jamanetworkopen.2026.31027">Andersson et al., JAMA Netw Open 2026 (registr UNOS)</a></small></div>
       </div>
     </div>
   </section>
@@ -252,11 +265,11 @@ footer a{color:var(--blush);text-decoration:underline}
     <div class="wrap cols3">
       <div>
         <h3>Proč to tak je</h3>
-        <p>Léky proti odhojení oslabují imunitu, která běžně ničí poškozené buňky a drží na uzdě některé viry. Za řadou nádorů stojí právě viry: virus Epsteina-Barrové za lymfomy, HPV za nádory konečníku, pohlavních orgánů a krku, hepatitida B a C za rakovinou jater, pravděpodobně i BK virus za některými nádory močového měchýře. Roli hraje i původní nemoc, například dřívější kouření.</p>
+        <p>Léky proti odhojení oslabují imunitu, která běžně ničí poškozené buňky a drží na uzdě některé viry. Výskyt některých nádorů proto souvisí s viry: lymfomy s virem Epsteina-Barrové (EBV), nádory konečníku, pohlavních orgánů a krku s HPV, rakovina jater s hepatitidou B a C a některé nádory močového měchýře pravděpodobně s BKV.</p><p>Účinek těchto léků může dále zesílit hlavně pokračující kouření, ale také obezita, nadměrné pití alkoholu, další chronická onemocnění a celkový zdravotní stav.</p>
       </div>
       <div>
         <h3>Kdy riziko hrozí</h3>
-        <p><strong>V prvních letech</strong> jsou nejčastější lymfom, melanom a rakovina štítné žlázy, později jejich riziko klesá. <strong>Stejné po celou dobu</strong> zůstává riziko například nádorů žaludku, slinivky, jícnu, jazyka, krku a leukemie. <strong>S přibývajícími lety</strong> roste riziko rakoviny plic, močového měchýře, tlustého střeva a pohlavních orgánů. Prevence proto platí po celý život.</p><p>Nejvyšší riziko je po transplantaci plic a srdce, kde je potřeba nejsilnější imunosuprese.</p>
+        <p>Nádory se po transplantaci mohou objevit kdykoli, ale některé mají typickou dobu výskytu.</p><p><strong>V prvních letech</strong> jsou nejčastější lymfom, melanom a rakovina štítné žlázy, později jejich riziko klesá. <strong>Stejné po celou dobu</strong> zůstává riziko například nádorů žaludku, slinivky, jícnu, jazyka, krku a leukemie. <strong>S přibývajícími lety</strong> roste riziko rakoviny plic, močového měchýře, tlustého střeva a pohlavních orgánů. Prevence proto platí po celý život.</p><p>Nejvyšší riziko je po transplantaci plic a srdce, kde je potřeba nejsilnější imunosuprese.</p>
       </div>
       <div>
         <h3>Pokud jste měli nádor už před transplantací</h3>
@@ -265,47 +278,47 @@ footer a{color:var(--blush);text-decoration:underline}
     </div>
   </section>
 
-  <section class="band">
+  <section class="band" id="styl">
     <div class="wrap">
-      <div class="head-row"><div><h2>Co můžete udělat každý den</h2><p class="lead">Šest kroků, které riziko snižují nejvíc. Platí před transplantací i po ní.</p></div><svg class="char" viewBox="0 0 160 240" role="img" aria-label="Postavička na procházce"><path d="M104 40 Q124 46 120 78 Q116 92 108 96 Q114 74 102 58 Z" fill="#2b2b30"/><ellipse cx="80" cy="233" rx="40" ry="4" fill="rgba(0,0,0,.10)"/><path d="M70 168 L58 222" stroke="#3a3a42" stroke-width="15" stroke-linecap="round"/><path d="M90 168 L100 222" stroke="#3a3a42" stroke-width="15" stroke-linecap="round"/><path d="M42 230 Q42 220 52 219 L66 221 L66 230 Z" fill="#ffffff"/><path d="M118 230 Q118 220 108 219 L96 221 L96 230 Z" fill="#ffffff"/><rect x="41" y="228" width="26" height="4" rx="2" fill="#2b2b30"/><rect x="95" y="228" width="24" height="4" rx="2" fill="#2b2b30"/><rect x="73" y="84" width="14" height="18" fill="#f5bd9c"/><path d="M73 90 Q80 98 87 90 L87 96 Q80 102 73 96 Z" fill="#e89a7c"/><path d="M50 112 Q46 140 50 160" stroke="#f5bd9c" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="50" cy="162" r="7" fill="#f5bd9c"/><path d="M110 112 Q114 140 110 160" stroke="#f5bd9c" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="110" cy="162" r="7" fill="#f5bd9c"/><path d="M48 104 Q60 98 72 97 Q80 104 88 97 Q100 98 112 104 Q118 108 118 122 L106 124 L106 168 L54 168 L54 124 L42 122 Q42 108 48 104 Z" fill="#c9b3d6"/><path d="M94 99 Q104 100 112 104 Q118 108 118 122 L106 124 L106 168 L92 168 Q98 140 94 99 Z" fill="#000" fill-opacity=".07"/><path d="M42 118 L54 120 M118 118 L106 120" stroke="#000" stroke-opacity=".14" stroke-width="3" stroke-linecap="round"/><rect x="54" y="162" width="52" height="6" fill="#000" fill-opacity=".10"/><path d="M71 97 L80 112 L89 97" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3" stroke-linejoin="round"/><circle cx="80" cy="124" r="1.8" fill="#fff" fill-opacity=".8"/><circle cx="80" cy="138" r="1.8" fill="#fff" fill-opacity=".8"/><circle cx="80" cy="152" r="1.8" fill="#fff" fill-opacity=".8"/><ellipse cx="52.5" cy="64" rx="5" ry="7" fill="#f5bd9c"/><ellipse cx="107.5" cy="64" rx="5" ry="7" fill="#f5bd9c"/><path d="M54 56 Q54 30 80 30 Q106 30 106 56 Q106 78 96 86 Q88 93 80 93 Q72 93 64 86 Q54 78 54 56 Z" fill="#f5bd9c"/><path d="M52 60 Q50 30 80 29 Q110 30 108 60 Q104 42 80 42 Q60 42 52 60 Z" fill="#2b2b30"/><rect x="64" y="52" width="12" height="4" rx="2" fill="#2b2b30" transform="rotate(-6 70 54)"/><rect x="84" y="52" width="12" height="4" rx="2" fill="#2b2b30" transform="rotate(6 90 54)"/><circle cx="70" cy="63" r="3.6" fill="#4b5866"/><circle cx="90" cy="63" r="3.6" fill="#4b5866"/><path d="M70 73 Q80 74 90 73 Q89 84 80 84 Q71 84 70 73 Z" fill="#fff"/><rect x="44" y="150" width="11" height="22" rx="3" fill="#bcdcef" stroke="#a9c6da" stroke-width="1.5"/><circle cx="50" cy="162" r="7" fill="#f5bd9c"/></svg></div>
+      <div class="head-row"><div><span class="kick">Zdravý životní styl</span><h2>Co můžete udělat každý den</h2><p class="lead">Šest kroků, které riziko snižují nejvíc. Platí před transplantací i po ní.</p></div><svg class="char" viewBox="0 0 160 240" role="img" aria-label="Postavička na procházce"><path d="M104 40 Q124 46 120 78 Q116 92 108 96 Q114 74 102 58 Z" fill="#2b2b30"/><ellipse cx="80" cy="233" rx="40" ry="4" fill="rgba(0,0,0,.10)"/><path d="M70 168 L58 222" stroke="#3a3a42" stroke-width="15" stroke-linecap="round"/><path d="M90 168 L100 222" stroke="#3a3a42" stroke-width="15" stroke-linecap="round"/><path d="M42 230 Q42 220 52 219 L66 221 L66 230 Z" fill="#ffffff"/><path d="M118 230 Q118 220 108 219 L96 221 L96 230 Z" fill="#ffffff"/><rect x="41" y="228" width="26" height="4" rx="2" fill="#2b2b30"/><rect x="95" y="228" width="24" height="4" rx="2" fill="#2b2b30"/><rect x="73" y="84" width="14" height="18" fill="#f5bd9c"/><path d="M73 90 Q80 98 87 90 L87 96 Q80 102 73 96 Z" fill="#e89a7c"/><path d="M50 112 Q46 140 50 160" stroke="#f5bd9c" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="50" cy="162" r="7" fill="#f5bd9c"/><path d="M110 112 Q114 140 110 160" stroke="#f5bd9c" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="110" cy="162" r="7" fill="#f5bd9c"/><path d="M48 104 Q60 98 72 97 Q80 104 88 97 Q100 98 112 104 Q118 108 118 122 L106 124 L106 168 L54 168 L54 124 L42 122 Q42 108 48 104 Z" fill="#c9b3d6"/><path d="M94 99 Q104 100 112 104 Q118 108 118 122 L106 124 L106 168 L92 168 Q98 140 94 99 Z" fill="#000" fill-opacity=".07"/><path d="M42 118 L54 120 M118 118 L106 120" stroke="#000" stroke-opacity=".14" stroke-width="3" stroke-linecap="round"/><rect x="54" y="162" width="52" height="6" fill="#000" fill-opacity=".10"/><path d="M71 97 L80 112 L89 97" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3" stroke-linejoin="round"/><circle cx="80" cy="124" r="1.8" fill="#fff" fill-opacity=".8"/><circle cx="80" cy="138" r="1.8" fill="#fff" fill-opacity=".8"/><circle cx="80" cy="152" r="1.8" fill="#fff" fill-opacity=".8"/><ellipse cx="52.5" cy="64" rx="5" ry="7" fill="#f5bd9c"/><ellipse cx="107.5" cy="64" rx="5" ry="7" fill="#f5bd9c"/><path d="M54 56 Q54 30 80 30 Q106 30 106 56 Q106 78 96 86 Q88 93 80 93 Q72 93 64 86 Q54 78 54 56 Z" fill="#f5bd9c"/><path d="M52 60 Q50 30 80 29 Q110 30 108 60 Q104 42 80 42 Q60 42 52 60 Z" fill="#2b2b30"/><rect x="64" y="52" width="12" height="4" rx="2" fill="#2b2b30" transform="rotate(-6 70 54)"/><rect x="84" y="52" width="12" height="4" rx="2" fill="#2b2b30" transform="rotate(6 90 54)"/><circle cx="70" cy="63" r="3.6" fill="#4b5866"/><circle cx="90" cy="63" r="3.6" fill="#4b5866"/><path d="M70 73 Q80 74 90 73 Q89 84 80 84 Q71 84 70 73 Z" fill="#fff"/><rect x="44" y="150" width="11" height="22" rx="3" fill="#bcdcef" stroke="#a9c6da" stroke-width="1.5"/><circle cx="50" cy="162" r="7" fill="#f5bd9c"/></svg></div>
       <div class="steps">
         <div class="step"><div class="n">1</div><div><h3><a class="hlink" href="#koureni">Nekuřte</a></h3><p>Nejvýznamnější riziko, které můžete ovlivnit. Přestat má smysl kdykoli a s odbornou pomocí je to mnohem snazší.</p><a class="more" href="#koureni">Co kouření způsobuje a kde najít pomoc →</a></div></div>
-        <div class="step"><div class="n l">2</div><div><h3><a class="hlink" href="#kuze">Chraňte kůži před sluncem</a></h3><p>Krém SPF 50+, oblečení s rukávy, klobouk, mezi 11. a 15. hodinou stín. Solárium vůbec.</p><a class="more" href="#kuze">Více o kůži a slunci →</a></div></div>
-        <div class="step"><div class="n">3</div><div><h3><a class="hlink" href="#alkohol">Omezte alkohol</a></h3><p>Zvyšuje riziko nádorů jater, jícnu, úst a prsu. Nejlepší je nepít vůbec; po transplantaci jater to platí vždy.</p><a class="more" href="#alkohol">Více o alkoholu →</a></div></div>
+        <div class="step"><div class="n l">2</div><div><h3><a class="hlink" href="#kuze">Chraňte kůži před sluncem</a></h3><p>Krém SPF 50+, oblečení s rukávy, klobouk, mezi 11. a 15. hodinou stín. Solárium vůbec. Krém kromě nádorů chrání kůži i před stárnutím.</p><a class="more" href="#kuze">Více o kůži a slunci →</a></div></div>
+        <div class="step"><div class="n">3</div><div><h3><a class="hlink" href="#alkohol">Omezte alkohol</a></h3><p>Zvyšuje riziko nádorů jater, jícnu, úst a prsu. Nejlepší je nepít vůbec. Pokud to nejde, pijte co nejméně. Po transplantaci jater platí úplná abstinence.</p><a class="more" href="#alkohol">Více o alkoholu →</a></div></div>
         <div class="step"><div class="n">4</div><div><h3><a class="hlink" href="#pohyb">Hýbejte se a hlídejte váhu</a></h3><p>Imunosupresiva mohou zvyšovat váhu, cukr i tlak. Pravidelný pohyb v rozsahu doporučeném týmem, hodně zeleniny a vlákniny.</p><a class="more" href="#pohyb">Více o pohybu, jídle a váze →</a></div></div>
         <div class="step"><div class="n">5</div><div><h3>Užívejte léky přesně podle plánu</h3><p>Dávku imunosupresiv si nikdy nesnižujte sami. Pokud se objeví nádor, léčbu upraví váš tým.</p></div></div>
-        <div class="step"><div class="n l">6</div><div><h3><a class="hlink" href="#samovysetreni">Znejte své tělo</a></h3><p>Jednou měsíčně si prohlédněte kůži; ženy prsy, muži varlata. Změny hlaste včas.</p></div></div>
+        <div class="step"><div class="n l">6</div><div><h3><a class="hlink" href="#samovysetreni">Znejte své tělo</a></h3><p>Jednou měsíčně si prohlédněte kůži a rty, ženy i prsy, muži varlata. Změny hlaste včas.</p><a class="more" href="#samovysetreni">Jak na samovyšetření, i s videem →</a></div></div>
       </div>
     </div>
   </section>
 
-  <section class="band soft">
+  <section class="band soft" id="screening">
     <div class="wrap">
-      <div class="head-row"><div><h2><a class="hlink" href="#prohlidky">Pravidelné prohlídky</a></h2><p class="lead">Po transplantaci platí přísnější režim u kůže, gynekologie a konečníku; ostatní screeningy alespoň v rozsahu národních programů.</p></div><svg class="char" viewBox="0 0 160 240" role="img" aria-label="Postavička lékařky s deskami"><circle cx="80" cy="22" r="11" fill="#7a4a2c"/><ellipse cx="80" cy="233" rx="40" ry="4" fill="rgba(0,0,0,.10)"/><path d="M58 164 H102 L100 222 H82 L80 184 L78 222 H60 Z" fill="#3a3a42"/><path d="M80 170 V184" stroke="#000" stroke-opacity=".15" stroke-width="2"/><path d="M55 230 Q55 220 64 219 L80 220 L80 230 Z" fill="#ffffff"/><path d="M105 230 Q105 220 96 219 L80 220 L80 230 Z" fill="#ffffff"/><rect x="54" y="228" width="27" height="4" rx="2" fill="#2b2b30"/><rect x="79" y="228" width="27" height="4" rx="2" fill="#2b2b30"/><rect x="73" y="84" width="14" height="18" fill="#f5bd9c"/><path d="M73 90 Q80 98 87 90 L87 96 Q80 102 73 96 Z" fill="#e89a7c"/><path d="M50 112 Q46 140 50 160" stroke="#f5bd9c" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="50" cy="162" r="7" fill="#f5bd9c"/><path d="M110 112 Q114 134 110 146" stroke="#f5bd9c" stroke-width="12" stroke-linecap="round" fill="none"/><path d="M48 104 Q60 98 72 97 Q80 104 88 97 Q100 98 112 104 Q118 108 118 122 L106 124 L106 168 L54 168 L54 124 L42 122 Q42 108 48 104 Z" fill="#9cc3e6"/><path d="M48 104 Q60 98 72 97 L80 132 L88 97 Q100 98 112 104 Q118 108 118 122 L106 124 L108 176 L52 176 L54 124 L42 122 Q42 108 48 104 Z" fill="#ffffff" stroke="#e3e3e8" stroke-width="1.5"/><path d="M72 98 Q66 120 76 132 Q84 134 84 124" stroke="#2b2b30" stroke-width="2.5" fill="none"/><circle cx="84" cy="124" r="3.5" fill="#2b2b30"/><ellipse cx="52.5" cy="64" rx="5" ry="7" fill="#f5bd9c"/><ellipse cx="107.5" cy="64" rx="5" ry="7" fill="#f5bd9c"/><path d="M54 56 Q54 30 80 30 Q106 30 106 56 Q106 78 96 86 Q88 93 80 93 Q72 93 64 86 Q54 78 54 56 Z" fill="#f5bd9c"/><path d="M52 60 Q50 30 80 29 Q110 30 108 60 Q106 44 94 40 Q80 46 62 44 Q56 50 52 60 Z" fill="#7a4a2c"/><rect x="64" y="52" width="12" height="4" rx="2" fill="#2b2b30" transform="rotate(-6 70 54)"/><rect x="84" y="52" width="12" height="4" rx="2" fill="#2b2b30" transform="rotate(6 90 54)"/><circle cx="70" cy="63" r="3.6" fill="#4b5866"/><circle cx="90" cy="63" r="3.6" fill="#4b5866"/><path d="M70 73 Q80 74 90 73 Q89 84 80 84 Q71 84 70 73 Z" fill="#fff"/><rect x="80" y="122" width="26" height="34" rx="3" fill="#e70000"/><rect x="84" y="128" width="18" height="24" rx="1" fill="#fff"/><path d="M87 134h12M87 140h12M87 146h8" stroke="#c9b3d6" stroke-width="2"/><rect x="88" y="118" width="10" height="6" rx="2" fill="#2b2b30"/><circle cx="108" cy="146" r="7" fill="#f5bd9c"/></svg></div>
+      <div class="head-row"><div><span class="kick">Screening a prevence</span><h2><a class="hlink" href="#prohlidky">Pravidelné prohlídky</a></h2><p class="lead">Po transplantaci platí přísnější režim u kůže, gynekologie a konečníku. Ostatní screeningy jsou stejné jako u ostatních lidí vašeho věku.</p></div><svg class="char" viewBox="0 0 160 240" role="img" aria-label="Postavička lékařky s deskami"><circle cx="80" cy="22" r="11" fill="#7a4a2c"/><ellipse cx="80" cy="233" rx="40" ry="4" fill="rgba(0,0,0,.10)"/><path d="M58 164 H102 L100 222 H82 L80 184 L78 222 H60 Z" fill="#3a3a42"/><path d="M80 170 V184" stroke="#000" stroke-opacity=".15" stroke-width="2"/><path d="M55 230 Q55 220 64 219 L80 220 L80 230 Z" fill="#ffffff"/><path d="M105 230 Q105 220 96 219 L80 220 L80 230 Z" fill="#ffffff"/><rect x="54" y="228" width="27" height="4" rx="2" fill="#2b2b30"/><rect x="79" y="228" width="27" height="4" rx="2" fill="#2b2b30"/><rect x="73" y="84" width="14" height="18" fill="#f5bd9c"/><path d="M73 90 Q80 98 87 90 L87 96 Q80 102 73 96 Z" fill="#e89a7c"/><path d="M50 112 Q46 140 50 160" stroke="#f5bd9c" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="50" cy="162" r="7" fill="#f5bd9c"/><path d="M110 112 Q114 134 110 146" stroke="#f5bd9c" stroke-width="12" stroke-linecap="round" fill="none"/><path d="M48 104 Q60 98 72 97 Q80 104 88 97 Q100 98 112 104 Q118 108 118 122 L106 124 L106 168 L54 168 L54 124 L42 122 Q42 108 48 104 Z" fill="#9cc3e6"/><path d="M48 104 Q60 98 72 97 L80 132 L88 97 Q100 98 112 104 Q118 108 118 122 L106 124 L108 176 L52 176 L54 124 L42 122 Q42 108 48 104 Z" fill="#ffffff" stroke="#e3e3e8" stroke-width="1.5"/><path d="M72 98 Q66 120 76 132 Q84 134 84 124" stroke="#2b2b30" stroke-width="2.5" fill="none"/><circle cx="84" cy="124" r="3.5" fill="#2b2b30"/><ellipse cx="52.5" cy="64" rx="5" ry="7" fill="#f5bd9c"/><ellipse cx="107.5" cy="64" rx="5" ry="7" fill="#f5bd9c"/><path d="M54 56 Q54 30 80 30 Q106 30 106 56 Q106 78 96 86 Q88 93 80 93 Q72 93 64 86 Q54 78 54 56 Z" fill="#f5bd9c"/><path d="M52 60 Q50 30 80 29 Q110 30 108 60 Q106 44 94 40 Q80 46 62 44 Q56 50 52 60 Z" fill="#7a4a2c"/><rect x="64" y="52" width="12" height="4" rx="2" fill="#2b2b30" transform="rotate(-6 70 54)"/><rect x="84" y="52" width="12" height="4" rx="2" fill="#2b2b30" transform="rotate(6 90 54)"/><circle cx="70" cy="63" r="3.6" fill="#4b5866"/><circle cx="90" cy="63" r="3.6" fill="#4b5866"/><path d="M70 73 Q80 74 90 73 Q89 84 80 84 Q71 84 70 73 Z" fill="#fff"/><rect x="80" y="122" width="26" height="34" rx="3" fill="#e70000"/><rect x="84" y="128" width="18" height="24" rx="1" fill="#fff"/><path d="M87 134h12M87 140h12M87 146h8" stroke="#c9b3d6" stroke-width="2"/><rect x="88" y="118" width="10" height="6" rx="2" fill="#2b2b30"/><circle cx="108" cy="146" r="7" fill="#f5bd9c"/></svg></div>
       <div class="tbl">
         <table class="stack">
-          <thead><tr><th>Co</th><th>Jak často</th><th>Na co myslet</th></tr></thead>
+          <thead><tr><th>Co</th><th>Jak často</th><th>Podrobnosti</th></tr></thead>
           <tbody>
-            <tr><td data-l="Co">Samovyšetření kůže a rtů</td><td data-l="Jak často">1× měsíčně</td><td data-l="Na co myslet">nové nebo měnící se skvrny, nehojící se ranky, změny na rtech</td></tr>
-            <tr><td data-l="Co">Kožní lékař</td><td data-l="Jak často">1× ročně</td><td data-l="Na co myslet">častěji po kožním nádoru a po transplantaci srdce či plic</td></tr>
-            <tr><td data-l="Co">Gynekolog</td><td data-l="Jak často">prohlídka 1× ročně; cytologie / HPV test každé 1 až 3 roky, dle gynekologa</td><td data-l="Na co myslet">při prohlídce i kontrola zevních rodidel a okolí konečníku</td></tr>
-                  <tr><td data-l="Co">Zubař a kontrola úst</td><td data-l="Jak často">každých 6 měsíců</td><td data-l="Na co myslet">nehojící se vřídky, bělavá ložiska</td></tr>
-            <tr><td data-l="Co">Tlusté střevo</td><td data-l="Jak často">dle národního programu</td><td data-l="Na co myslet">při PSC nebo střevním zánětu kolonoskopie každý rok; po transplantaci jater je vhodnější kolonoskopie</td></tr>
-      <tr><td data-l="Co">Konečník (řitní otvor)</td><td data-l="Jak často">od 10 let po transplantaci, dle lékaře</td><td data-l="Na co myslet">dříve po análním styku nebo při změnách na děložním čípku; bradavice, svědění a krvácení hlaste hned</td></tr>
-      <tr><td data-l="Co">Mamografie</td><td data-l="Jak často">každé 2 roky od 45 let</td><td data-l="Na co myslet">stejně jako u ostatních žen</td></tr>
-      <tr><td data-l="Co">Prostata</td><td data-l="Jak často">dle národního programu</td><td data-l="Na co myslet">stejně jako u ostatních mužů</td></tr>
-      <tr><td data-l="Co">CT plic</td><td data-l="Jak často">kuřáci a bývalí kuřáci 55–74 let s kuřáckou zátěží aspoň 20 balíčkoroků (od roku 2027 ve věku 50–79 let)</td><td data-l="Na co myslet">nízkodávkové CT; 20 balíčkoroků = 1 krabička denně po 20 let</td></tr>
-      <tr><td data-l="Co">Játra (ultrazvuk)</td><td data-l="Jak často">jen při cirhóze nebo chronické hepatitidě B či C, každých 6 až 12 měsíců</td><td data-l="Na co myslet">lékař vám může doporučit ultrazvuk jater, často s krevním testem (AFP); zeptejte se, zda se vás týká</td></tr>
+            <tr><td data-l="Co">Kůže a rty</td><td data-l="Jak často">samovyšetření 1× měsíčně; kožní lékař 1× ročně</td><td data-l="Podrobnosti">Kožní lékař prohlédne celé tělo včetně rtů a hlavy. Po kožním nádoru a po transplantaci srdce či plic chodíte častěji, podle dermatologa.</td></tr>
+            <tr class="f"><td data-l="Co">Gynekolog</td><td data-l="Jak často">prohlídka 1× ročně; cytologie / HPV test každé 1 až 3 roky, podle gynekologa</td><td data-l="Podrobnosti">Gynekolog prohlédne i zevní rodidla, pochvu a okolí konečníku. Na prohlídky choďte i po odstranění dělohy nebo vaječníků.</td></tr>
+            <tr><td data-l="Co">Zubař a kontrola úst</td><td data-l="Jak často">každých 6 měsíců</td><td data-l="Podrobnosti">Zubař prohlédne i sliznici úst, jazyk, dásně a rty.</td></tr>
+            <tr><td data-l="Co">Tlusté střevo a konečník</td><td data-l="Jak často">od 45 let test stolice na skryté krvácení 1× za 2 roky, nebo kolonoskopie 1× za 10 let; okolí konečníku: prohlídka 1× ročně</td><td data-l="Podrobnosti">Test stolice vám dá praktický lékař nebo gynekolog, při pozitivním výsledku následuje kolonoskopie. Při PSC (primární sklerozující cholangitida, dlouhodobý zánět žlučových cest) nebo chronickém zánětu střev (Crohnova nemoc, ulcerózní kolitida) kolonoskopie každý rok, v jakémkoli věku. Po transplantaci jater je vhodnější kolonoskopie. Od 10 let po transplantaci vám lékař může doporučit i vyšetření řitního kanálu.</td></tr>
+            <tr class="f"><td data-l="Co">Prsa</td><td data-l="Jak často">samovyšetření 1× měsíčně; mamografie každé 2 roky od 45 let</td><td data-l="Podrobnosti">Žádanku na mamografii vám dá praktický lékař nebo gynekolog. <a href="#samovysetreni">Jak na samovyšetření, i s videem</a>.</td></tr>
+            <tr class="m"><td data-l="Co">Prostata</td><td data-l="Jak často">50 až 69 let: PSA z krve; další test za 4 roky (PSA pod 1) nebo za 2 roky (PSA 1 až 3)</td><td data-l="Podrobnosti">PSA zařídí praktický lékař. Od hodnoty 3 vás pošle k urologovi, obvykle na magnetickou rezonanci. Vyšší PSA ještě neznamená nádor.</td></tr>
+            <tr><td data-l="Co">Plíce</td><td data-l="Jak často">50 až 79 let (od roku 2027), kuřáci a bývalí kuřáci s kuřáckou zátěží aspoň 20 balíčkoroků: nízkodávkové CT, další podle výsledku</td><td data-l="Podrobnosti">20 balíčkoroků = 1 krabička denně po 20 let. Do programu vás pošle praktický nebo plicní lékař.</td></tr>
+            <tr><td data-l="Co">Játra (ultrazvuk)</td><td data-l="Jak často">jen při cirhóze nebo chronické hepatitidě B či C, každých 6 až 12 měsíců</td><td data-l="Podrobnosti">Ultrazvuk často doplní krevní test (AFP). Zeptejte se lékaře, zda se vás týká.</td></tr>
           </tbody>
         </table>
       </div>
-      <p style="margin-top:14px"><a class="more" href="#prohlidky">Všechny prohlídky a rady podle orgánu →</a></p>
+      <p class="sexkey"><span class="sw f"></span>pouze ženy <span class="sw m"></span>pouze muži</p>
+      <p style="margin-top:14px"><a class="more" href="#prohlidky">Všechny prohlídky a rady podle orgánu →</a> &nbsp; <a class="more" href="#objednat">Kde se objednat →</a></p>
     </div>
   </section>
 
-  <section class="band">
+  <section class="band" id="infekce">
     <div class="wrap cols">
       <div>
+        <span class="kick">Prevence chronických infekcí</span>
         <h2><a class="hlink" href="#ockovani">Očkování</a></h2>
         <p class="lead">Vakcíny fungují nejlépe před transplantací, kdy imunita ještě není tlumená léky.</p>
         <p><strong>HPV</strong> způsobuje nádory děložního hrdla, konečníku, rodidel a krku, u žen i mužů. Lidé s oslabenou imunitou dostávají 3 dávky bez ohledu na věk. Transplantace se kvůli očkování <strong>neodkládá</strong>.</p>
@@ -313,7 +326,7 @@ footer a{color:var(--blush);text-decoration:underline}
       </div>
       <div>
         <h3><a class="hlink" href="#ockovani">Další doporučená očkování</a></h3>
-        <p>Chřipka, covid-19, pneumokoky, pásový opar, RSV od 50 let, tetanus, hepatitida B a klíšťová encefalitida. Živé vakcíny (spalničky, plané neštovice) jen před transplantací.</p>
+        <p>Chřipka, covid-19, pneumokoky, pásový opar, RSV od 50 let, tetanus, hepatitida B a klíšťová encefalitida. <strong>Živé vakcíny (spalničky, plané neštovice) jen před transplantací.</strong></p>
         <p><a class="more" href="#ockovani">Přehled všech vakcín →</a></p>
       </div>
     </div>
@@ -322,12 +335,12 @@ footer a{color:var(--blush);text-decoration:underline}
   <section class="band soft">
     <div class="wrap">
       <h2>Podle transplantovaného orgánu</h2>
-      <p class="lead">Základní doporučení platí pro všechny. Pro každý orgán je ale pár věcí navíc.</p>
+      <p class="lead">Základní doporučení platí pro všechny. Pro každý orgán je ale pár věcí navíc. Klikněte na svůj orgán.</p>
       <div class="cols">
-        <div><h3><a class="hlink" href="#ledvina">Ledvina</a></h3><p>Které prohlídky po transplantaci potřebujete, péče o kůži a vlastní ledviny a kdy se ozvat.</p></div>
-        <div><h3><a class="hlink" href="#jatra">Játra</a></h3><p>Novým játrům nejvíc pomůžete bez alkoholu. Při primární sklerozující cholangitidě pravidelná kolonoskopie.</p></div>
-        <div><h3><a class="hlink" href="#srdce">Srdce</a></h3><p>Kožní lékař každý rok, běžné screeningy, kardiorehabilitace a ochrana nového srdce.</p></div>
-        <div><h3>Plíce</h3><p>Nekouřit a chránit kůži před sluncem. Po transplantaci jedné plíce tým sleduje i tu vlastní.</p></div>
+        <div><h3><a class="hlink" href="#ledvina">Ledvina</a></h3><p>Které prohlídky po transplantaci potřebujete, péče o kůži a vlastní ledviny a kdy se ozvat.</p><a class="more" href="#ledvina">Otevřít stránku →</a></div>
+        <div><h3><a class="hlink" href="#jatra">Játra</a></h3><p>Novým játrům nejvíc pomůžete bez alkoholu. Při primární sklerozující cholangitidě pravidelná kolonoskopie.</p><a class="more" href="#jatra">Otevřít stránku →</a></div>
+        <div><h3><a class="hlink" href="#srdce">Srdce</a></h3><p>Kožní lékař každý rok, běžné screeningy, kardiorehabilitace a ochrana nového srdce.</p><a class="more" href="#srdce">Otevřít stránku →</a></div>
+        <div><h3><a class="hlink" href="#plice">Plíce</a></h3><p>Nejvyšší riziko ze všech transplantací. Kůže od prvního roku, vlastní plíce a při cystické fibróze dřívější kolonoskopie.</p><a class="more" href="#plice">Otevřít stránku →</a></div>
       </div>
     </div>
   </section>
@@ -469,9 +482,9 @@ footer a{color:var(--blush);text-decoration:underline}
         <li><a href="https://doi.org/10.1016/j.ajt.2026.07.033">Americká transplantační společnost (AST): Vaccination and Safe Living Strategies for SOT Candidates and Recipients, 2026</a></li>
         <li><a href="https://immunisationhandbook.health.gov.au/node/929">Australian Immunisation Handbook: očkování před transplantací a po ní</a></li>
         <li><a href="https://doi.org/10.1111/ctr.13590">AST: Human Papillomavirus Infection in SOT Recipients, 2019</a></li>
-        <li><a href="https://onlinelibrary.wiley.com/doi/10.1002/ijc.70529">Timm S. a kol.: HPV-Related Cancers in SOT Recipients, dánská studie, 2026</a></li>
-        <li><a href="https://academic.oup.com/cid/article/73/3/e661/6054974">Boey L. a kol.: očkování 9valentní HPV vakcínou po transplantaci, 2021</a></li>
-        <li><a href="https://academic.oup.com/ndt/article-abstract/32/1/132/2931147">Praditpornsilpa K. a kol.: HPV vakcína u onemocnění ledvin před transplantací, 2016</a></li>
+        <li><a href="https://onlinelibrary.wiley.com/doi/10.1002/ijc.70529">Timm S. et al.: HPV-Related Cancers in SOT Recipients, dánská studie, 2026</a></li>
+        <li><a href="https://academic.oup.com/cid/article/73/3/e661/6054974">Boey L. et al.: očkování 9valentní HPV vakcínou po transplantaci, 2021</a></li>
+        <li><a href="https://academic.oup.com/ndt/article-abstract/32/1/132/2931147">Praditpornsilpa K. et al.: HPV vakcína u onemocnění ledvin před transplantací, 2016</a></li>
         <li><a href="https://fnmotol.cz/wp-content/uploads/2024/09/KMEK.pdf">FN Motol: Klíšťová meningoencefalitida, informace o očkování</a></li>
         <li><a href="https://vakcinace.eu/storage/files/3/doporuceni_a_stanoviska/2025/ockovani-proti-hpv.pdf">Česká vakcinologická společnost ČLS JEP: Doporučení k očkování proti HPV, 2025</a></li>
       </ol>
@@ -564,8 +577,8 @@ footer a{color:var(--blush);text-decoration:underline}
         <h2>A co jedna sklenička?</h2>
         <p>Možná jste slyšeli o „nízkorizikovém pití“. Pro prevenci nádorů ale hranice, pod kterou by alkohol neškodil, neexistuje.</p>
         <p>Jedna sklenička výjimečně, třeba na svatbě, není důvod k panice. Pití by ale nemělo být pravidelné, natož každodenní. Platí to i pro „jedno pivo k jídlu“.</p>
+        <p>Pokud se vám nedaří úplně přestat, pijte co nejméně a ne pravidelně. I tak to má smysl.</p>
         <p><strong>Po transplantaci jater neplatí ani výjimka: žádný alkohol, nikdy.</strong></p>
-        <p>Ideálně tedy ani pivo. Proto existují nealkoholické verze piva i vína.</p>
       </div>
     </div>
   </section>
@@ -599,7 +612,7 @@ footer a{color:var(--blush);text-decoration:underline}
       <p class="pull">Po transplantaci jater platí: žádný alkohol, a to natrvalo.</p>
       <p>Pokud byla důvodem transplantace nemoc jater způsobená alkoholem, návrat k pití je pro nový orgán největší hrozbou. Zvyšuje riziko nádorů hlavy, krku a jícnu, nemocí srdce a opakovaného poškození jater.</p>
       <p>Pokud máte chuť se napít nebo už se to stalo, řekněte to svému týmu. Není to selhání a nikdo vás nebude trestat. Čím dřív si řeknete o pomoc, tím líp se dá situace zvládnout.</p>
-      <p class="note">Nealkoholické pivo označené „nealko“ může obsahovat až 0,5 % alkoholu. Po transplantaci jater volte verze s 0,0 % a poraďte se s týmem.</p>
+      <p class="note">Nealkoholické pivo může obsahovat stopy alkoholu, nejvýš 0,5 %. Existují i piva s 0,0 %.</p>
     </div>
   </section>
   <section class="band">
@@ -618,13 +631,13 @@ footer a{color:var(--blush);text-decoration:underline}
       <details class="srcbox"><summary>Zdroje k této stránce</summary>
       <ol>
         <li><a href="https://www.who.int/azerbaijan/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health">WHO: No level of alcohol consumption is safe for our health, 2023</a></li>
-        <li><a href="https://pubmed.ncbi.nlm.nih.gov/36603913/">Anderson BO a kol.: Health and cancer risks associated with low levels of alcohol consumption. Lancet Public Health 2023</a></li>
-        <li><a href="https://www.clinician.com/articles/does-alcohol-provide-any-health-benefit">Zhao J., Stockwell T. a kol.: Moderate alcohol use and all-cause mortality, meta-analýza 107 studií. JAMA Netw Open 2023 (shrnutí)</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/36603913/">Anderson BO et al.: Health and cancer risks associated with low levels of alcohol consumption. Lancet Public Health 2023</a></li>
+        <li><a href="https://www.clinician.com/articles/does-alcohol-provide-any-health-benefit">Zhao J., Stockwell T. et al.: Moderate alcohol use and all-cause mortality, meta-analýza 107 studií. JAMA Netw Open 2023 (shrnutí)</a></li>
         <li><a href="https://cancer-code-europe.iarc.who.int/wp-content/uploads/2025/08/6-european-code-against-cancer-alcohol-consumption-factsheet.pdf">Evropský kodex proti rakovině, 5. vydání: alkohol (fact sheet), IARC 2025</a></li>
-        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12809474">Feliu A. a kol.: ECAC5 – tobacco, second-hand smoke, alcohol and cancer. Mol Oncol 2026</a></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12809474">Feliu A. et al.: ECAC5 – tobacco, second-hand smoke, alcohol and cancer. Mol Oncol 2026</a></li>
         <li><a href="https://www.iarc.who.int/reference/european-code-against-cancer-4th-edition-alcohol-drinking-and-cancer-2">IARC: European Code against Cancer 4th edition – alcohol drinking and cancer</a></li>
         <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10480527">Alcohol relapse after liver transplantation and survival (JHEP Reports 2023)</a></li>
-        <li><a href="https://www.drugsandalcohol.ie/40628/">Germani G. a kol.: Liver transplantation in alcohol-related liver disease. UEG J 2024</a></li>
+        <li><a href="https://www.drugsandalcohol.ie/40628/">Germani G. et al.: Liver transplantation in alcohol-related liver disease. UEG J 2024</a></li>
         <li><a href="https://easlcampus.eu/sites/default/files/2024-11/EASL_CPGs_liver_transplantation_2024.pdf">EASL: Clinical practice guidelines on liver transplantation, 2024</a></li>
       </ol>
       </details>
@@ -675,12 +688,12 @@ footer a{color:var(--blush);text-decoration:underline}
     <div class="wrap">
       <h2>Jídlo</h2>
       <div class="steps pics">
-        <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="44" rx="28" ry="9" fill="#e9dff2"/><ellipse cx="32" cy="42" rx="22" ry="6" fill="#ffffff"/><path d="M20 40c0-8 6-12 9-12s5 5 3 10z" fill="#8fb3a1"/><path d="M24 30c-2-4 1-8 5-6 1-4 7-4 7 1 4 0 5 5 1 6" fill="#8fb3a1"/><circle cx="40" cy="36" r="6" fill="#e70000"/><path d="M40 30l2-3" stroke="#5a7d6b" stroke-width="2" stroke-linecap="round"/><path d="M30 40l16-14" stroke="#ae3e2b" stroke-width="5" stroke-linecap="round"/></svg><div><h3>Základ z rostlin</h3><p>Celozrnné pečivo a přílohy, zelenina, luštěniny a ovoce by měly tvořit většinu talíře.</p></div></div>
+        <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="44" rx="28" ry="9" fill="#e9dff2"/><ellipse cx="32" cy="42" rx="22" ry="6" fill="#ffffff"/><path d="M20 40c0-8 6-12 9-12s5 5 3 10z" fill="#8fb3a1"/><path d="M24 30c-2-4 1-8 5-6 1-4 7-4 7 1 4 0 5 5 1 6" fill="#8fb3a1"/><circle cx="40" cy="36" r="6" fill="#e70000"/><path d="M40 30l2-3" stroke="#5a7d6b" stroke-width="2" stroke-linecap="round"/><path d="M30 40l16-14" stroke="#ae3e2b" stroke-width="5" stroke-linecap="round"/></svg><div><h3>Základ z rostlin</h3><p>Celozrnné pečivo a přílohy, zelenina, luštěniny a ovoce by měly tvořit většinu talíře. Ultrazpracované potraviny omezte a solte méně, pomůže to udržet krevní tlak.</p></div></div>
         <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="50" rx="24" ry="5" fill="#e9dff2"/><path d="M14 34c0-6 6-8 18-8s18 2 18 8-6 8-18 8-18-2-18-8z" fill="#2e2e35"/><path d="M22 30c2 3 2 6 0 9M32 29c2 4 2 7 0 11M42 30c2 3 2 6 0 9" stroke="#a3403a" stroke-width="2" fill="none"/><path d="M12 14l40 36" stroke="#e70000" stroke-width="5" stroke-linecap="round"/></svg><div><h3>Méně masa, žádné uzeniny</h3><p>Červené maso omezte, uzeniny a jiné zpracované maso vynechejte. Dostatek bílkovin dodají i ryby, drůbež, luštěniny a mléčné výrobky.</p></div></div>
-        <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="56" rx="16" ry="3" fill="#e9dff2"/><path d="M18 10h28l-4 44H22z" fill="#f1ecf6"/><path d="M20 26h24l-2.6 28H22.6z" fill="#b8c8d9"/><path d="M26 32v16" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".7"/></svg><div><h3>Pijte hlavně vodu</h3><p>Omezte slazené nápoje a ultrazpracované potraviny. Méně soli pomáhá udržet tlak.</p></div></div>
+        <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="56" rx="16" ry="3" fill="#e9dff2"/><path d="M18 10h28l-4 44H22z" fill="#f1ecf6"/><path d="M20 26h24l-2.6 28H22.6z" fill="#b8c8d9"/><path d="M26 32v16" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".7"/></svg><div><h3>Pijte dostatečně</h3><p>Hlavně vodu nebo neslazený čaj. Slazené nápoje omezte.</p></div></div>
         <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M6 36a26 26 0 0 0 52 0z" fill="#e70000"/><path d="M10 36a22 22 0 0 0 44 0z" fill="#f2a49b"/><path d="M32 36v20M32 36L17 50M32 36l15 14M32 36L12 42M32 36l20 6" stroke="#fbf0ef" stroke-width="2"/><path d="M8 14l48 40" stroke="#1d1d22" stroke-width="5" stroke-linecap="round"/></svg><div><h3>Pozor na grapefruit</h3><p>Grapefruit a pomelo mění hladinu některých imunosupresiv v krvi. Vynechejte je.</p></div></div>
         <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="22" width="22" height="32" rx="4" fill="#1d1d22"/><rect x="18" y="16" width="18" height="8" rx="2" fill="#9b7fb8"/><rect x="20" y="32" width="14" height="12" fill="#e9dff2"/><path d="M44 54c0-14 4-24 14-30-2 12-6 22-14 30z" fill="#8fb3a1"/><path d="M44 54c4-10 8-18 12-24" stroke="#5a7d6b" stroke-width="2" fill="none"/></svg><div><h3>Doplňky a bylinky jen po poradě</h3><p>Některé, například třezalka, ovlivňují účinek léků. Než začnete cokoli užívat, zeptejte se lékaře nebo lékárníka.</p></div></div>
-        <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="28" cy="38" rx="22" ry="12" fill="#3a0812"/><path d="M48 36l14-6" stroke="#3a0812" stroke-width="6" stroke-linecap="round"/><path d="M14 36c2-8 10-10 16-8s12-2 14 4-4 10-14 10-18 0-16-6z" fill="#ffffff"/><circle cx="29" cy="34" r="5" fill="#e8a33d"/></svg><div><h3>Bezpečné jídlo</h3><p>Maso a vejce dobře propečené, žádné nepasterizované mléčné výrobky.</p></div></div>
+        <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="28" cy="38" rx="22" ry="12" fill="#3a0812"/><path d="M48 36l14-6" stroke="#3a0812" stroke-width="6" stroke-linecap="round"/><path d="M14 36c2-8 10-10 16-8s12-2 14 4-4 10-14 10-18 0-16-6z" fill="#ffffff"/><circle cx="29" cy="34" r="5" fill="#e8a33d"/></svg><div><h3>Bezpečné jídlo</h3><p>Maso a vejce dobře tepelně upravené, žádné nepasterizované mléčné výrobky.</p></div></div>
       </div>
     </div>
   </section>
@@ -696,8 +709,8 @@ footer a{color:var(--blush);text-decoration:underline}
       <details class="srcbox"><summary>Zdroje k této stránce</summary>
       <ol>
         <li><a href="https://www.mcgill.ca/spot/article/exercise-solid-organ-transplant-candidates-and-recipients">CST + CAN-RESTORE: Exercise for SOT candidates and recipients. Transplantation 2019</a></li>
-        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10898592">Stylemans D. a kol.: Physical exercise after solid organ transplantation. Transpl Int 2024</a></li>
-        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12809479">Leitzmann MF a kol.: ECAC5 – diet, excess body weight, physical activity. Mol Oncol 2026</a></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10898592">Stylemans D. et al.: Physical exercise after solid organ transplantation. Transpl Int 2024</a></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12809479">Leitzmann MF et al.: ECAC5 – diet, excess body weight, physical activity. Mol Oncol 2026</a></li>
         <li><a href="https://cancer-code-europe.iarc.who.int/">Evropský kodex proti rakovině, 5. vydání</a></li>
         <li><a href="https://www.who.int/publications/i/item/9789240015128">WHO: Guidelines on physical activity and sedentary behaviour, 2020</a></li>
         <li><a href="https://ct24.ceskatelevize.cz/clanek/domaci/v-zahrebu-budou-o-medaile-bojovat-sportovci-po-transplantaci-282562">ČT24: Hry pro transplantované sportovce</a></li>
@@ -730,11 +743,11 @@ footer a{color:var(--blush);text-decoration:underline}
           <tbody>
             <tr><td data-l="Co">Samovyšetření kůže a rtů</td><td data-l="Jak často">1× měsíčně</td><td data-l="Na co myslet">nové skvrny, bulky, drsná místa, nehojící se ranky, změny na rtech</td></tr>
             <tr><td data-l="Co">Kožní lékař</td><td data-l="Jak často">1× ročně, v prvních letech raději 2× ročně</td><td data-l="Na co myslet">po kožním nádoru vás bude dermatolog sledovat pravidelně</td></tr>
-            <tr><td data-l="Co">Gynekolog (cytologie)</td><td data-l="Jak často">1× ročně až 1× za 3 roky, dle gynekologa</td><td data-l="Na co myslet">při prohlídce se kontroluje i oblast konečníku a zevních rodidel</td></tr>
+            <tr class="f"><td data-l="Co">Gynekolog (cytologie)</td><td data-l="Jak často">1× ročně až 1× za 3 roky, dle gynekologa</td><td data-l="Na co myslet">při prohlídce se kontroluje i oblast konečníku a zevních rodidel</td></tr>
             <tr><td data-l="Co">Prohlídka konečníku a pohlavních orgánů</td><td data-l="Jak často">1× ročně</td><td data-l="Na co myslet">u žen i mužů; prohlédne gynekolog, urolog nebo jiný lékař; bradavice, svědění nebo krvácení hlaste hned</td></tr>
-            <tr><td data-l="Co">Tlusté střevo</td><td data-l="Jak často">dle národního programu</td><td data-l="Na co myslet">u příjemců ledviny se objevuje častěji a dříve, i před 50. rokem; screening neodkládejte</td></tr>
-            <tr><td data-l="Co">Mamografie</td><td data-l="Jak často">každé 2 roky od 45 let</td><td data-l="Na co myslet">stejně jako u ostatních žen</td></tr>
-            <tr><td data-l="Co">Prostata</td><td data-l="Jak často">dle národního programu</td><td data-l="Na co myslet">stejně jako u ostatních mužů</td></tr>
+            <tr><td data-l="Co">Tlusté střevo</td><td data-l="Jak často">od 45 let test stolice na skryté krvácení 1× za 2 roky, nebo kolonoskopie 1× za 10 let</td><td data-l="Na co myslet">u příjemců ledviny se objevuje častěji a dříve, i před 50. rokem; screening neodkládejte</td></tr>
+            <tr class="f"><td data-l="Co">Mamografie</td><td data-l="Jak často">každé 2 roky od 45 let</td><td data-l="Na co myslet">stejně jako u ostatních žen</td></tr>
+            <tr class="m"><td data-l="Co">Prostata</td><td data-l="Jak často">50 až 69 let: PSA z krve; další test za 4 roky (PSA pod 1) nebo za 2 roky (PSA 1 až 3)</td><td data-l="Na co myslet">PSA zařídí praktický lékař. Od hodnoty 3 vás pošle k urologovi, obvykle na magnetickou rezonanci. Vyšší PSA ještě neznamená nádor.</td></tr>
             <tr><td data-l="Co">Vlastní ledviny</td><td data-l="Jak často">rutinně ne; při vyšším riziku ultrazvuk, viz tabulka níže</td><td data-l="Na co myslet">rakovina vlastních ledvin je po transplantaci častější; krev v moči hlaste vždy</td></tr>
             <tr><td data-l="Co">Játra (ultrazvuk)</td><td data-l="Jak často">jen při cirhóze nebo chronické hepatitidě B či C, každých 6 až 12 měsíců</td><td data-l="Na co myslet">lékař vám může doporučit ultrazvuk jater, často s krevním testem (AFP); zeptejte se, zda se vás týká</td></tr>
             <tr><td data-l="Co">Virus EBV</td><td data-l="Jak často">v prvním roce po transplantaci</td><td data-l="Na co myslet">kontroly v krvi zajišťuje transplantační tým</td></tr>
@@ -742,6 +755,7 @@ footer a{color:var(--blush);text-decoration:underline}
           </tbody>
         </table>
       </div>
+      <p class="sexkey"><span class="sw f"></span>pouze ženy <span class="sw m"></span>pouze muži</p>
       <p class="note" style="margin-top:12px">Plán prohlídek by měl být vždy individuální. Lékař zohlední váš věk, celkový zdravotní stav a předchozí nemoci.</p>
       <h3 style="margin-top:28px">Vlastní ledviny: kdy ultrazvuk</h3>
       <p>Vaše původní ledviny zůstávají v těle. Pokud patříte do některé z těchto skupin, lékař vám může doporučit pravidelný ultrazvuk.</p>
@@ -800,19 +814,19 @@ footer a{color:var(--blush);text-decoration:underline}
       <details class="srcbox"><summary>Zdroje k této stránce</summary>
       <ol>
         <li><a href="https://tts.org/kdigo/downloads/kdigo/KDIGO_KidneyTxGuideline.pdf">KDIGO: Clinical practice guideline for the care of kidney transplant recipients. Am J Transplant 2009;9(Suppl 3)</a></li>
-        <li><a href="https://doi.org/10.1097/TP.0000000000003136">Chadban SJ a kol.: KDIGO guideline on the evaluation and management of candidates for kidney transplantation. Transplantation 2020</a></li>
+        <li><a href="https://doi.org/10.1097/TP.0000000000003136">Chadban SJ et al.: KDIGO guideline on the evaluation and management of candidates for kidney transplantation. Transplantation 2020</a></li>
         <li><a href="https://doi.org/10.1093/ndt/gft218">ERBP: Guideline on the management and evaluation of the kidney donor and recipient. Nephrol Dial Transplant 2013</a></li>
-        <li><a href="https://doi.org/10.1186/s12882-017-0553-2">Baker RJ a kol.: Renal Association guideline in post-operative care in the kidney transplant recipient. BMC Nephrol 2017</a></li>
+        <li><a href="https://doi.org/10.1186/s12882-017-0553-2">Baker RJ et al.: Renal Association guideline in post-operative care in the kidney transplant recipient. BMC Nephrol 2017</a></li>
         <li><a href="https://www.kidney.org/sites/default/files/02-50-4080_ABB_ManagingTransRecipBk_Neph.pdf">NKF KDOQI: Managing kidney transplant recipients, clinical guide</a></li>
         <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3152279">Wong G, Chapman JR, Craig JC: Cancer screening in renal transplant recipients: what is the evidence? CJASN 2008</a></li>
         <li><a href="https://doi.org/10.7861/clinmed.2019-0423">Manickavasagar R, Thuraisingham R: Post renal-transplant malignancy surveillance. Clin Med 2020</a></li>
-        <li><a href="https://doi.org/10.34067/KID.0000000000000545">Bigotte Vieira M a kol.: Cancer screening and cancer treatment in kidney transplant recipients. Kidney360 2024</a></li>
-        <li><a href="https://doi.org/10.1053/j.ackd.2021.09.002">Murakami N a kol.: Transplant onconephrology in patients with kidney transplants. Adv Chronic Kidney Dis 2022</a></li>
+        <li><a href="https://doi.org/10.34067/KID.0000000000000545">Bigotte Vieira M et al.: Cancer screening and cancer treatment in kidney transplant recipients. Kidney360 2024</a></li>
+        <li><a href="https://doi.org/10.1053/j.ackd.2021.09.002">Murakami N et al.: Transplant onconephrology in patients with kidney transplants. Adv Chronic Kidney Dis 2022</a></li>
         <li><a href="https://doi.org/10.1503/cmaj.250712">Rampersad C, Bau J: Primary care for recipients of kidney transplants. CMAJ 2025</a></li>
-        <li><a href="https://doi.org/10.1093/ckj/sfab072">Devresse A a kol.: How to manage cigarette smoking in kidney transplant candidates and recipients? Clin Kidney J 2021</a></li>
+        <li><a href="https://doi.org/10.1093/ckj/sfab072">Devresse A et al.: How to manage cigarette smoking in kidney transplant candidates and recipients? Clin Kidney J 2021</a></li>
         <li><a href="https://doi.org/10.3389/fmed.2018.00302">Nolte Fong JV, Moore LW: Nutrition trends in kidney transplant recipients. Front Med 2018</a></li>
         <li><a href="https://doi.org/10.3390/nu14234996">Górska M, Kurnatowska I: Nutrition disturbances and metabolic complications in kidney transplant recipients. Nutrients 2022</a></li>
-        <li><a href="https://doi.org/10.3389/ti.2024.13965">Saleem N a kol.: Global survey of cancer screening practices for kidney transplant candidates and recipients. Transpl Int 2025</a></li>
+        <li><a href="https://doi.org/10.3389/ti.2024.13965">Saleem N et al.: Global survey of cancer screening practices for kidney transplant candidates and recipients. Transpl Int 2025</a></li>
       </ol>
       </details>
     </div>
@@ -841,15 +855,16 @@ footer a{color:var(--blush);text-decoration:underline}
           <tbody>
             <tr><td data-l="Co">Samovyšetření kůže a rtů</td><td data-l="Jak často">1× měsíčně</td><td data-l="Na co myslet">nové skvrny, bulky, drsná místa, nehojící se ranky</td></tr>
             <tr><td data-l="Co">Kožní lékař</td><td data-l="Jak často">1× ročně, od prvního roku</td><td data-l="Na co myslet">kožní nádory jsou po transplantaci srdce nejčastější</td></tr>
-            <tr><td data-l="Co">Prostata</td><td data-l="Jak často">dle národního programu</td><td data-l="Na co myslet">po kůži druhý nejčastější nádor u mužů po transplantaci srdce</td></tr>
-            <tr><td data-l="Co">Plíce</td><td data-l="Jak často">kuřáci a bývalí kuřáci 55–74 let s kuřáckou zátěží aspoň 20 balíčkoroků (od roku 2027 ve věku 50–79 let)</td><td data-l="Na co myslet">nízkodávkové CT; rakovina plic patří mezi tři nejčastější nádory po transplantaci srdce</td></tr>
-            <tr><td data-l="Co">Mamografie</td><td data-l="Jak často">každé 2 roky od 45 let</td><td data-l="Na co myslet">stejně jako u ostatních žen</td></tr>
-            <tr><td data-l="Co">Tlusté střevo</td><td data-l="Jak často">dle národního programu</td><td data-l="Na co myslet">stejně jako u ostatních lidí</td></tr>
+            <tr class="m"><td data-l="Co">Prostata</td><td data-l="Jak často">50 až 69 let: PSA z krve; další test za 4 roky (PSA pod 1) nebo za 2 roky (PSA 1 až 3)</td><td data-l="Na co myslet">po kůži druhý nejčastější nádor u mužů po transplantaci srdce</td></tr>
+            <tr><td data-l="Co">Plíce</td><td data-l="Jak často">50 až 79 let (od roku 2027), kuřáci a bývalí kuřáci s kuřáckou zátěží aspoň 20 balíčkoroků: nízkodávkové CT, další podle výsledku</td><td data-l="Na co myslet">nízkodávkové CT; rakovina plic patří mezi tři nejčastější nádory po transplantaci srdce</td></tr>
+            <tr class="f"><td data-l="Co">Mamografie</td><td data-l="Jak často">každé 2 roky od 45 let</td><td data-l="Na co myslet">stejně jako u ostatních žen</td></tr>
+            <tr><td data-l="Co">Tlusté střevo</td><td data-l="Jak často">od 45 let test stolice na skryté krvácení 1× za 2 roky, nebo kolonoskopie 1× za 10 let</td><td data-l="Na co myslet">test stolice vám dá praktický lékař nebo gynekolog</td></tr>
             <tr><td data-l="Co">Gynekolog a vyšetření genitálu a konečníku</td><td data-l="Jak často">pravidelně</td><td data-l="Na co myslet">kontrola bradavic a jiných změn způsobených HPV, u žen i mužů</td></tr>
             <tr><td data-l="Co">Játra (ultrazvuk)</td><td data-l="Jak často">jen při cirhóze nebo chronické hepatitidě B či C, každých 6 až 12 měsíců</td><td data-l="Na co myslet">lékař vám může doporučit ultrazvuk jater, často s krevním testem (AFP); zeptejte se, zda se vás týká</td></tr>
           </tbody>
         </table>
       </div>
+      <p class="sexkey"><span class="sw f"></span>pouze ženy <span class="sw m"></span>pouze muži</p>
     </div>
   </section>
   <section class="band">
@@ -904,10 +919,95 @@ footer a{color:var(--blush);text-decoration:underline}
     <div class="wrap">
       <details class="srcbox"><summary>Zdroje k této stránce</summary>
       <ol>
-        <li><a href="https://doi.org/10.1016/j.healun.2022.10.015">Velleca A a kol.: The ISHLT guidelines for the care of heart transplant recipients. J Heart Lung Transplant 2023;42(5):e1–e141</a></li>
-        <li><a href="https://frontierspartnerships.org/journals/transplant-international/articles/10.1111/tri.13520/full">Crow LD a kol.: Initial skin cancer screening for solid organ transplant recipients, Delphi consensus. Transpl Int 2019</a></li>
-        <li><a href="https://pubmed.ncbi.nlm.nih.gov/22045767/">Engels EA a kol.: Spectrum of cancer risk among US solid organ transplant recipients. JAMA 2011</a></li>
+        <li><a href="https://doi.org/10.1016/j.healun.2022.10.015">Velleca A et al.: The ISHLT guidelines for the care of heart transplant recipients. J Heart Lung Transplant 2023;42(5):e1–e141</a></li>
+        <li><a href="https://frontierspartnerships.org/journals/transplant-international/articles/10.1111/tri.13520/full">Crow LD et al.: Initial skin cancer screening for solid organ transplant recipients, Delphi consensus. Transpl Int 2019</a></li>
+        <li><a href="https://doi.org/10.1001/jama.2011.1592">Engels EA et al.: Spectrum of cancer risk among US solid organ transplant recipients. JAMA 2011</a></li>
         <li><a href="https://www.mcgill.ca/spot/article/exercise-solid-organ-transplant-candidates-and-recipients">CST + CAN-RESTORE: Exercise for SOT candidates and recipients. Transplantation 2019</a></li>
+      </ol>
+      </details>
+    </div>
+  </section>
+</section>
+
+<!-- ============ PLÍCE ============ -->
+<section data-view="plice">
+  <header class="hero band">
+    <div class="wrap">
+      <div>
+        <a class="back" href="#uvod">← Zpět na úvod</a>
+        <h1>Po transplantaci plic</h1>
+        <p class="lead">Po transplantaci plic je riziko nádorů ze všech transplantací nejvyšší, protože imunitu je potřeba tlumit nejvíc. Nejčastější jsou nádory kůže. Ochrana před sluncem a pravidelné prohlídky pomohou zachytit změny včas.</p>
+      </div>
+      <svg class="char" viewBox="0 0 160 240" role="img" aria-label="Postavička v klobouku s opalovacím krémem"><path d="M50 60 Q48 26 80 24 Q112 26 110 60 L114 132 Q80 140 46 132 Z" fill="#8a5a3a"/><ellipse cx="80" cy="233" rx="40" ry="4" fill="rgba(0,0,0,.10)"/><path d="M58 164 H102 L100 222 H82 L80 184 L78 222 H60 Z" fill="#b4b4ba"/><path d="M80 170 V184" stroke="#000" stroke-opacity=".15" stroke-width="2"/><path d="M55 230 Q55 220 64 219 L80 220 L80 230 Z" fill="#ffffff"/><path d="M105 230 Q105 220 96 219 L80 220 L80 230 Z" fill="#ffffff"/><rect x="54" y="228" width="27" height="4" rx="2" fill="#2b2b30"/><rect x="79" y="228" width="27" height="4" rx="2" fill="#2b2b30"/><rect x="73" y="84" width="14" height="18" fill="#f5bd9c"/><path d="M73 90 Q80 98 87 90 L87 96 Q80 102 73 96 Z" fill="#e89a7c"/><path d="M50 112 Q46 140 50 160" stroke="#f5bd9c" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="50" cy="162" r="7" fill="#f5bd9c"/><path d="M110 112 Q116 118 112 124" stroke="#f5bd9c" stroke-width="12" stroke-linecap="round" fill="none"/><path d="M48 104 Q60 98 72 97 Q80 104 88 97 Q100 98 112 104 Q118 108 118 122 L106 124 L106 168 L54 168 L54 124 L42 122 Q42 108 48 104 Z" fill="#9cc3e6"/><path d="M94 99 Q104 100 112 104 Q118 108 118 122 L106 124 L106 168 L92 168 Q98 140 94 99 Z" fill="#000" fill-opacity=".07"/><path d="M42 118 L54 120 M118 118 L106 120" stroke="#000" stroke-opacity=".14" stroke-width="3" stroke-linecap="round"/><rect x="54" y="162" width="52" height="6" fill="#000" fill-opacity=".10"/><path d="M71 97 L80 112 L89 97" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3" stroke-linejoin="round"/><circle cx="80" cy="124" r="1.8" fill="#fff" fill-opacity=".8"/><circle cx="80" cy="138" r="1.8" fill="#fff" fill-opacity=".8"/><circle cx="80" cy="152" r="1.8" fill="#fff" fill-opacity=".8"/><ellipse cx="52.5" cy="64" rx="5" ry="7" fill="#f5bd9c"/><ellipse cx="107.5" cy="64" rx="5" ry="7" fill="#f5bd9c"/><path d="M54 56 Q54 30 80 30 Q106 30 106 56 Q106 78 96 86 Q88 93 80 93 Q72 93 64 86 Q54 78 54 56 Z" fill="#f5bd9c"/><path d="M52 62 Q50 28 80 27 Q110 28 108 62 Q104 46 92 40 Q78 52 56 56 Z" fill="#8a5a3a"/><rect x="64" y="52" width="12" height="4" rx="2" fill="#2b2b30" transform="rotate(-6 70 54)"/><rect x="84" y="52" width="12" height="4" rx="2" fill="#2b2b30" transform="rotate(6 90 54)"/><circle cx="70" cy="63" r="3.6" fill="#4b5866"/><circle cx="90" cy="63" r="3.6" fill="#4b5866"/><path d="M70 73 Q80 74 90 73 Q89 84 80 84 Q71 84 70 73 Z" fill="#fff"/><path d="M60 34 Q62 12 80 12 Q98 12 100 34 Z" fill="#e70000"/><ellipse cx="80" cy="34" rx="38" ry="7" fill="#e70000"/><rect x="61" y="27" width="38" height="5" fill="#fff"/><path d="M110 120 Q114 136 101 141" stroke="#f5bd9c" stroke-width="12" stroke-linecap="round" fill="none"/><g transform="rotate(-14 98 128)"><rect x="89" y="112" width="18" height="32" rx="3" fill="#ffffff" stroke="#d6d6dc" stroke-width="1.5"/><rect x="91.5" y="105" width="13" height="9" rx="2" fill="#e70000"/><text x="98" y="127" font-size="7" font-weight="800" text-anchor="middle" fill="#e70000" font-family="Arial,sans-serif">SPF</text><text x="98" y="136" font-size="7" font-weight="800" text-anchor="middle" fill="#e70000" font-family="Arial,sans-serif">50+</text></g><circle cx="102" cy="141" r="7" fill="#f5bd9c"/></svg>
+    </div>
+  </header>
+  <section class="band soft">
+    <div class="wrap">
+      <h2>Prohlídky po transplantaci plic</h2>
+      <p class="lead">Navíc oproti ostatním lidem: kůže od prvního roku, vlastní plíce po transplantaci jedné plíce a při cystické fibróze dřívější kolonoskopie.</p>
+      <div class="tbl">
+        <table class="stack">
+          <thead><tr><th>Co</th><th>Jak často</th><th>Na co myslet</th></tr></thead>
+          <tbody>
+            <tr><td data-l="Co">Samovyšetření kůže a rtů</td><td data-l="Jak často">1× měsíčně</td><td data-l="Na co myslet">nové nebo měnící se skvrny, drsná místa, nehojící se ranky, změny na rtech</td></tr>
+            <tr><td data-l="Co">Kožní lékař</td><td data-l="Jak často">od prvního roku po transplantaci, nejméně 1× ročně; často i častěji, podle dermatologa</td><td data-l="Na co myslet">kožní nádory jsou po transplantaci plic nejčastější a s léty jich přibývá</td></tr>
+            <tr><td data-l="Co">Vlastní plíce</td><td data-l="Jak často">po transplantaci jedné plíce: CT hrudníku podle transplantačního centra</td><td data-l="Na co myslet">rakovina plic se objevuje hlavně v plíci, která zůstala, zvlášť u bývalých kuřáků a při plicní fibróze</td></tr>
+            <tr><td data-l="Co">Uzliny a lymfomy</td><td data-l="Jak často">na každé kontrole, nejvíc v prvním roce</td><td data-l="Na co myslet">lymfomy jsou po transplantaci plic častější než po jiných transplantacích; zvětšené uzliny, horečky nebo noční pocení hlaste hned</td></tr>
+            <tr><td data-l="Co">Tlusté střevo</td><td data-l="Jak často">od 45 let test stolice na skryté krvácení 1× za 2 roky, nebo kolonoskopie 1× za 10 let</td><td data-l="Na co myslet">test stolice vám dá praktický lékař nebo gynekolog</td></tr>
+            <tr><td data-l="Co">Tlusté střevo při cystické fibróze</td><td data-l="Jak často">kolonoskopie od 30 let, poprvé do 2 let po transplantaci, potom každých 5 let</td><td data-l="Na co myslet">u cystické fibrózy je riziko nádorů tlustého střeva po transplantaci mnohonásobně vyšší; test stolice nestačí</td></tr>
+            <tr class="f"><td data-l="Co">Gynekolog</td><td data-l="Jak často">prohlídka 1× ročně; cytologie / HPV test každé 1 až 3 roky, podle gynekologa</td><td data-l="Na co myslet">prohlédne i zevní rodidla, pochvu a okolí konečníku</td></tr>
+            <tr class="f"><td data-l="Co">Mamografie</td><td data-l="Jak často">každé 2 roky od 45 let</td><td data-l="Na co myslet">k tomu samovyšetření prsu 1× měsíčně</td></tr>
+            <tr class="m"><td data-l="Co">Prostata</td><td data-l="Jak často">50 až 69 let: PSA z krve; další test za 4 roky (PSA pod 1) nebo za 2 roky (PSA 1 až 3)</td><td data-l="Na co myslet">od hodnoty 3 vás praktický lékař pošle k urologovi</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sexkey"><span class="sw f"></span>pouze ženy <span class="sw m"></span>pouze muži</p>
+      <p class="note" style="margin-top:12px">Plán prohlídek je vždy individuální. Transplantační centrum zohlední váš věk, původní nemoc a celkový zdravotní stav.</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap cols">
+      <div>
+        <h2>Kůže</h2>
+        <p>Po transplantaci plic se berou nejsilnější imunosupresiva, a kůže je proto nejzranitelnější. Kožních nádorů s léty přibývá.</p>
+        <ul>
+          <li>Krém SPF 50+ každý den, oblečení a klobouk.</li>
+          <li>Kožní lékař od prvního roku, ne až když se něco objeví.</li>
+          <li>Prohlížejte si kůži a rty a změny hlaste.</li>
+        </ul>
+        <p><a class="more" href="#kuze">Více o kůži a slunci →</a></p>
+      </div>
+      <div>
+        <h2>Bez cigaret, napořád</h2>
+        <p>Kouření ohrožuje nové plíce i tu vlastní, pokud vám zůstala. Platí to i pro elektronické cigarety a pasivní kouření. Pokud někdo z domácnosti kouří, ať kouří venku, nebo ještě lépe přestane také.</p>
+        <p><a class="more" href="#koureni">Jak přestat a kde najít pomoc →</a></p>
+        <h2 style="margin-top:28px">Očkování proti HPV</h2>
+        <p>Pro věk 9–45 let se doporučují všechny 3 dávky, nejlépe ještě před transplantací. Po transplantaci se očkovat také může, jen odpověď bývá slabší.</p>
+        <p><a class="more" href="#hpv">Vše o očkování proti HPV →</a></p>
+      </div>
+    </div>
+  </section>
+  <section class="band alert">
+    <div class="wrap">
+      <h2>Kdy se ozvat</h2>
+      <div class="syms">
+        <div><svg class="sym" viewBox="0 0 80 80" aria-hidden="true"><path d="M8 58c10-22 22-34 44-38 10-2 18 2 20 8-14 6-26 18-34 36z" fill="#f2c4ad"/><ellipse cx="44" cy="40" rx="6" ry="4.5" fill="#1d1d22"/><circle cx="44" cy="40" r="13" fill="none" stroke="#9b7fb8" stroke-width="4"/><path d="M53 50l12 12" stroke="#9b7fb8" stroke-width="6" stroke-linecap="round"/></svg><p>nová nebo měnící se skvrna na kůži či rtech</p></div>
+        <div><svg class="sym" viewBox="0 0 80 80" aria-hidden="true"><path d="M14 74V46c0-14 12-22 26-22s26 8 26 22v28z" fill="#9b7fb8"/><circle cx="40" cy="16" r="11" fill="#f2c4ad"/><circle cx="30" cy="48" r="5" fill="#e70000"/><circle cx="30" cy="48" r="9" fill="none" stroke="#e70000" stroke-width="2" stroke-dasharray="3 3"/></svg><p>dušnost, horečka nebo kašel, které nepřecházejí</p></div>
+        <div><svg class="sym" viewBox="0 0 80 80" aria-hidden="true"><path d="M40 12v22" stroke="#9b7fb8" stroke-width="5" stroke-linecap="round"/><path d="M36 30c-6-6-18-4-22 10-3 12-2 24 4 26 8 3 16-4 18-14z" fill="#c9b3d6"/><path d="M44 30c6-6 18-4 22 10 3 12 2 24-4 26-8 3-16-4-18-14z" fill="#c9b3d6"/><path d="M58 18c4 0 6-2 6-5M64 24c4 0 7-3 7-7" stroke="#b8c8d9" stroke-width="3" fill="none" stroke-linecap="round"/></svg><p>dlouhotrvající kašel nebo vykašlávání krve</p></div>
+        <div><svg class="sym" viewBox="0 0 80 80" aria-hidden="true"><rect x="22" y="8" width="12" height="50" rx="6" fill="#f1ecf6"/><rect x="25" y="22" width="6" height="36" rx="3" fill="#e70000"/><circle cx="28" cy="62" r="10" fill="#e70000"/><path d="M54 18c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z" fill="#b8c8d9"/><path d="M62 42c3 4 4 6 4 8a4 4 0 0 1-8 0c0-2 1-4 4-8z" fill="#b8c8d9"/></svg><p>zvětšené uzliny, horečka bez infekce, noční pocení nebo hubnutí</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="band src" style="padding-block:20px 28px">
+    <div class="wrap">
+      <details class="srcbox"><summary>Zdroje k této stránce</summary>
+      <ol>
+        <li><a href="https://doi.org/10.1001/jamanetworkopen.2026.31027">Andersson C et al.: Cancer incidence after solid organ transplant by organ type and time since transplant (registr UNOS). JAMA Netw Open 2026</a></li>
+        <li><a href="https://doi.org/10.1001/jama.2011.1592">Engels EA et al.: Spectrum of cancer risk among US solid organ transplant recipients. JAMA 2011</a></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9003605">Lung cancer in recipients after lung transplant: single-centre experience and literature review. BMJ Open Respir Res 2022</a></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7296446">Fink AK et al.: Cancer risk among lung transplant recipients with cystic fibrosis. J Cyst Fibros 2017</a></li>
+        <li><a href="https://www.cff.org/media/34336/download">Cystic Fibrosis Foundation: consensus statements for the care of cystic fibrosis lung transplant recipients</a></li>
+        <li><a href="https://doi.org/10.1111/tri.13520">Crow LD et al.: Initial skin cancer screening for solid organ transplant recipients, Delphi consensus. Transpl Int 2019</a></li>
       </ol>
       </details>
     </div>
@@ -936,18 +1036,19 @@ footer a{color:var(--blush);text-decoration:underline}
           <tbody>
             <tr><td data-l="Co">Samovyšetření kůže a rtů</td><td data-l="Jak často">1× měsíčně</td><td data-l="Na co myslet">nové skvrny, bulky, drsná místa, nehojící se ranky</td></tr>
             <tr><td data-l="Co">Kožní lékař</td><td data-l="Jak často">1× ročně</td><td data-l="Na co myslet">po kožním nádoru častěji</td></tr>
-            <tr><td data-l="Co">Tlusté střevo</td><td data-l="Jak často">dle národního programu, lékař může doporučit kolonoskopii každých 5 let; při PSC nebo střevním zánětu častěji, obvykle každý rok, v jakémkoli věku</td><td data-l="Na co myslet">po transplantaci jater je vhodnější kolonoskopie než test stolice; přesný interval určí gastroenterolog</td></tr>
+            <tr><td data-l="Co">Tlusté střevo</td><td data-l="Jak často">od 45 let; lékař může místo testu stolice doporučit kolonoskopii každých 5 let; při PSC nebo střevním zánětu častěji, obvykle každý rok, v jakémkoli věku</td><td data-l="Na co myslet">po transplantaci jater je vhodnější kolonoskopie než test stolice; přesný interval určí gastroenterolog</td></tr>
             <tr><td data-l="Co">Játra (ultrazvuk)</td><td data-l="Jak často">každých 6 až 12 měsíců, pokud se v nových játrech znovu objeví cirhóza</td><td data-l="Na co myslet">u nádoru v minulosti viz další řádek</td></tr>
             <tr><td data-l="Co">Po transplantaci kvůli nádoru jater nebo žlučových cest</td><td data-l="Jak často">CT nebo magnetická rezonance a krevní testy (nádorové markery), zpočátku každé 3 až 12 měsíců, obvykle 2 až 5 let</td><td data-l="Na co myslet">plán určí transplantační centrum podle rizika, že se nádor vrátí</td></tr>
             <tr><td data-l="Co">Ušní, nosní, krční lékař</td><td data-l="Jak často">jednou během prvního roku po transplantaci</td><td data-l="Na co myslet">pro kuřáky a bývalé kuřáky, po jaterní nemoci z alkoholu a při infekci HPV</td></tr>
-            <tr><td data-l="Co">Plíce</td><td data-l="Jak často">kuřáci a bývalí kuřáci 55–74 let s kuřáckou zátěží aspoň 20 balíčkoroků (od roku 2027 ve věku 50–79 let)</td><td data-l="Na co myslet">nízkodávkové CT; 20 balíčkoroků = 1 krabička denně po 20 let</td></tr>
-            <tr><td data-l="Co">Gynekolog</td><td data-l="Jak často">cytologie / HPV test každé 1 až 3 roky, při pozitivním HPV testu 1× ročně</td><td data-l="Na co myslet">při pozitivním HPV i stěr z konečníku</td></tr>
-            <tr><td data-l="Co">Mamografie</td><td data-l="Jak často">každé 2 roky od 45 let</td><td data-l="Na co myslet">stejně jako u ostatních žen</td></tr>
-            <tr><td data-l="Co">Prostata</td><td data-l="Jak často">dle národního programu</td><td data-l="Na co myslet">stejně jako u ostatních mužů</td></tr>
+            <tr><td data-l="Co">Plíce</td><td data-l="Jak často">50 až 79 let (od roku 2027), kuřáci a bývalí kuřáci s kuřáckou zátěží aspoň 20 balíčkoroků: nízkodávkové CT, další podle výsledku</td><td data-l="Na co myslet">nízkodávkové CT; 20 balíčkoroků = 1 krabička denně po 20 let</td></tr>
+            <tr class="f"><td data-l="Co">Gynekolog</td><td data-l="Jak často">cytologie / HPV test každé 1 až 3 roky, při pozitivním HPV testu 1× ročně</td><td data-l="Na co myslet">při pozitivním HPV i stěr z konečníku</td></tr>
+            <tr class="f"><td data-l="Co">Mamografie</td><td data-l="Jak často">každé 2 roky od 45 let</td><td data-l="Na co myslet">stejně jako u ostatních žen</td></tr>
+            <tr class="m"><td data-l="Co">Prostata</td><td data-l="Jak často">50 až 69 let: PSA z krve; další test za 4 roky (PSA pod 1) nebo za 2 roky (PSA 1 až 3)</td><td data-l="Na co myslet">PSA zařídí praktický lékař. Od hodnoty 3 vás pošle k urologovi, obvykle na magnetickou rezonanci. Vyšší PSA ještě neznamená nádor.</td></tr>
           </tbody>
         </table>
       </div>
-      <p style="font-size:.9rem">PSC je primární sklerozující cholangitida. Střevním zánětem myslíme Crohnovu nemoc nebo ulcerózní kolitidu.</p>
+      <p class="sexkey"><span class="sw f"></span>pouze ženy <span class="sw m"></span>pouze muži</p>
+      <p style="font-size:.9rem">PSC (primární sklerozující cholangitida) je dlouhodobý zánět žlučových cest, který zvyšuje riziko nádorů tlustého střeva a žlučových cest. Střevním zánětem myslíme Crohnovu nemoc nebo ulcerózní kolitidu.</p>
     </div>
   </section>
   <section class="band">
@@ -995,7 +1096,7 @@ footer a{color:var(--blush);text-decoration:underline}
     <div class="wrap">
       <details class="srcbox"><summary>Zdroje k této stránce</summary>
       <ol>
-        <li><a href="https://doi.org/10.1097/LVT.0000000000000785">Sharma P a kol.: AASLD AST Practice Guideline on adult liver transplantation: Diagnosis and management of long-term complications. Liver Transpl 2026;32:1157–1193</a></li>
+        <li><a href="https://doi.org/10.1097/LVT.0000000000000785">Sharma P et al.: AASLD AST Practice Guideline on adult liver transplantation: Diagnosis and management of long-term complications. Liver Transpl 2026;32:1157–1193</a></li>
         <li><a href="https://doi.org/10.1016/j.jhep.2024.07.032">EASL Clinical Practice Guidelines on liver transplantation. J Hepatol 2024</a></li>
       </ol>
       </details>
@@ -1048,7 +1149,7 @@ footer a{color:var(--blush);text-decoration:underline}
         <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M24 10L12 16L6 34L14 37L18 26V56H46V26L50 37L58 34L52 16L40 10Q32 18 24 10Z" fill="#9cc3e6"/><path d="M24 10Q32 18 40 10" stroke="#fff" stroke-width="2.5" fill="none"/><text x="32" y="44" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="9" fill="#1d1d22">UPF 50+</text></svg><div><h3>Oblečení</h3><p>Dlouhé rukávy, dlouhé kalhoty nebo sukně z husté látky. Nejlépe s označením UPF 40 nebo 50+.</p></div></div>
         <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 38Q21 16 32 16Q43 16 44 38Z" fill="#f0d6b3"/><ellipse cx="32" cy="40" rx="28" ry="8" fill="#e9c9a0"/><rect x="20" y="31" width="24" height="5" fill="#e70000"/></svg><div><h3>Klobouk</h3><p>Se širokou krempou, která zastíní obličej, uši i krk. Kšiltovka uši a krk nechrání.</p></div></div>
         <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M6 28l5-4M58 28l-5-4" stroke="#1d1d22" stroke-width="3" stroke-linecap="round"/><rect x="9" y="26" width="20" height="16" rx="7" fill="#1d1d22"/><rect x="35" y="26" width="20" height="16" rx="7" fill="#1d1d22"/><path d="M29 31q3-3 6 0" stroke="#1d1d22" stroke-width="3" fill="none"/><path d="M14 31l5-2M40 31l5-2" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><div><h3>Sluneční brýle</h3><p>S UV ochranou a značkou CE, nejlépe takové, které zakrývají i boky.</p></div></div>
-        <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-18 32 32)"><rect x="22" y="14" width="20" height="40" rx="5" fill="#e70000"/><rect x="25" y="8" width="14" height="8" rx="2" fill="#1d1d22"/><rect x="25" y="26" width="14" height="14" rx="2" fill="#fff"/><text x="32" y="36.5" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="8" fill="#c40000">50+</text></g></svg><div><h3>Krém SPF 50+</h3><p>S označením UVA v kroužku. Každý den na obličej, uši, krk a ruce, na celé tělo 6 až 8 lžiček. Znovu každé 2 hodiny a po koupání nebo pocení. Na rty balzám s SPF.</p></div></div>
+        <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-18 32 32)"><rect x="22" y="14" width="20" height="40" rx="5" fill="#e70000"/><rect x="25" y="8" width="14" height="8" rx="2" fill="#1d1d22"/><rect x="25" y="26" width="14" height="14" rx="2" fill="#fff"/><text x="32" y="36.5" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="8" fill="#c40000">50+</text></g></svg><div><h3>Krém SPF 50+</h3><p>S označením UVA v kroužku. Každý den na obličej, uši, krk a ruce, na celé tělo 6 až 8 lžiček. Znovu každé 2 hodiny a po koupání nebo pocení. Na rty balzám s SPF. Kromě nádorů chrání kůži i před stárnutím.</p></div></div>
         <div class="step"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="26" width="36" height="14" rx="7" fill="#c9b3d6"/><path d="M18 20h28" stroke="#c9b3d6" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="32" r="24" fill="none" stroke="#e70000" stroke-width="4.5"/><path d="M15 15L49 49" stroke="#e70000" stroke-width="4.5" stroke-linecap="round"/></svg><div><h3>Nikdy solárium</h3><p>Solárium zvyšuje riziko rakoviny kůže. Po transplantaci ho nepoužívejte vůbec.</p></div></div>
       </div>
       <div class="gtk">
@@ -1091,7 +1192,7 @@ footer a{color:var(--blush);text-decoration:underline}
       <details class="srcbox"><summary>Zdroje k této stránce</summary>
       <ol>
         <li><a href="https://doi.org/10.1016/j.ejca.2023.113251">Evropská doporučení pro spinocelulární karcinom kůže (EADO, EDF, EORTC), část 1: diagnostika a prevence, 2023</a></li>
-        <li><a href="https://doi.org/10.1111/tri.13520">Crow LD a kol.: Screening rakoviny kůže po transplantaci, konsenzus odborníků. Transpl Int 2019</a></li>
+        <li><a href="https://doi.org/10.1111/tri.13520">Crow LD et al.: Screening rakoviny kůže po transplantaci, konsenzus odborníků. Transpl Int 2019</a></li>
         <li><a href="https://www.skinhealthinfo.org.uk/condition/skin-cancer-in-organ-transplant-recipients/">British Association of Dermatologists: Skin cancer in organ transplant recipients</a></li>
         <li><a href="https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/">NHS: Sunscreen and sun safety</a></li>
         <li><a href="https://www.dermatologiepropraxi.cz/pdfs/der/2019/02/10.pdf">Dermatologie pro praxi: Fotoprotekce, 2019</a></li>
@@ -1117,33 +1218,45 @@ footer a{color:var(--blush);text-decoration:underline}
     <div class="wrap">
       <div class="tbl">
         <table class="stack">
-          <thead><tr><th>Co</th><th>Jak často</th><th>Na co myslet</th></tr></thead>
+          <thead><tr><th>Co</th><th>Jak často</th><th>Podrobnosti</th></tr></thead>
           <tbody>
-            <tr><td data-l="Co">Samovyšetření kůže a rtů</td><td data-l="Jak často">1× měsíčně</td><td data-l="Na co myslet">nové nebo měnící se skvrny, nehojící se ranky, změny na rtech</td></tr>
-            <tr><td data-l="Co">Kožní lékař</td><td data-l="Jak často">1× ročně</td><td data-l="Na co myslet">častěji po kožním nádoru a po transplantaci srdce či plic</td></tr>
-            <tr><td data-l="Co">Gynekolog</td><td data-l="Jak často">prohlídka 1× ročně; cytologie / HPV test každé 1 až 3 roky, dle gynekologa</td><td data-l="Na co myslet">při prohlídce i kontrola zevních rodidel a okolí konečníku</td></tr>
-                  <tr><td data-l="Co">Zubař a kontrola úst</td><td data-l="Jak často">každých 6 měsíců</td><td data-l="Na co myslet">nehojící se vřídky, bělavá ložiska</td></tr>
-            <tr><td data-l="Co">Tlusté střevo</td><td data-l="Jak často">dle národního programu</td><td data-l="Na co myslet">při PSC nebo střevním zánětu kolonoskopie každý rok; po transplantaci jater je vhodnější kolonoskopie</td></tr>
-            <tr><td data-l="Co">Konečník (řitní otvor)</td><td data-l="Jak často">od 10 let po transplantaci, dle lékaře</td><td data-l="Na co myslet">dříve po análním styku nebo při změnách na děložním čípku; bradavice, svědění a krvácení hlaste hned</td></tr>
-            <tr><td data-l="Co">Mamografie</td><td data-l="Jak často">každé 2 roky od 45 let</td><td data-l="Na co myslet">stejně jako u ostatních žen</td></tr>
-            <tr><td data-l="Co">Prostata</td><td data-l="Jak často">dle národního programu</td><td data-l="Na co myslet">stejně jako u ostatních mužů</td></tr>
-            <tr><td data-l="Co">CT plic</td><td data-l="Jak často">kuřáci a bývalí kuřáci 55–74 let s kuřáckou zátěží aspoň 20 balíčkoroků (od roku 2027 ve věku 50–79 let)</td><td data-l="Na co myslet">nízkodávkové CT; 20 balíčkoroků = 1 krabička denně po 20 let</td></tr>
-      <tr><td data-l="Co">Játra (ultrazvuk)</td><td data-l="Jak často">jen při cirhóze nebo chronické hepatitidě B či C, každých 6 až 12 měsíců</td><td data-l="Na co myslet">lékař vám může doporučit ultrazvuk jater, často s krevním testem (AFP); zeptejte se, zda se vás týká</td></tr>
+            <tr><td data-l="Co">Kůže a rty</td><td data-l="Jak často">samovyšetření 1× měsíčně; kožní lékař 1× ročně</td><td data-l="Podrobnosti">Kožní lékař prohlédne celé tělo včetně rtů a hlavy. Po kožním nádoru a po transplantaci srdce či plic chodíte častěji, podle dermatologa.</td></tr>
+            <tr class="f"><td data-l="Co">Gynekolog</td><td data-l="Jak často">prohlídka 1× ročně; cytologie / HPV test každé 1 až 3 roky, podle gynekologa</td><td data-l="Podrobnosti">Gynekolog prohlédne i zevní rodidla, pochvu a okolí konečníku. Na prohlídky choďte i po odstranění dělohy nebo vaječníků.</td></tr>
+            <tr><td data-l="Co">Zubař a kontrola úst</td><td data-l="Jak často">každých 6 měsíců</td><td data-l="Podrobnosti">Zubař prohlédne i sliznici úst, jazyk, dásně a rty.</td></tr>
+            <tr><td data-l="Co">Tlusté střevo a konečník</td><td data-l="Jak často">od 45 let test stolice na skryté krvácení 1× za 2 roky, nebo kolonoskopie 1× za 10 let; okolí konečníku: prohlídka 1× ročně</td><td data-l="Podrobnosti">Test stolice vám dá praktický lékař nebo gynekolog, při pozitivním výsledku následuje kolonoskopie. Při PSC (primární sklerozující cholangitida, dlouhodobý zánět žlučových cest) nebo chronickém zánětu střev (Crohnova nemoc, ulcerózní kolitida) kolonoskopie každý rok, v jakémkoli věku. Po transplantaci jater je vhodnější kolonoskopie. Od 10 let po transplantaci vám lékař může doporučit i vyšetření řitního kanálu.</td></tr>
+            <tr class="f"><td data-l="Co">Prsa</td><td data-l="Jak často">samovyšetření 1× měsíčně; mamografie každé 2 roky od 45 let</td><td data-l="Podrobnosti">Žádanku na mamografii vám dá praktický lékař nebo gynekolog. <a href="#samovysetreni">Jak na samovyšetření, i s videem</a>.</td></tr>
+            <tr class="m"><td data-l="Co">Prostata</td><td data-l="Jak často">50 až 69 let: PSA z krve; další test za 4 roky (PSA pod 1) nebo za 2 roky (PSA 1 až 3)</td><td data-l="Podrobnosti">PSA zařídí praktický lékař. Od hodnoty 3 vás pošle k urologovi, obvykle na magnetickou rezonanci. Vyšší PSA ještě neznamená nádor.</td></tr>
+            <tr><td data-l="Co">Plíce</td><td data-l="Jak často">50 až 79 let (od roku 2027), kuřáci a bývalí kuřáci s kuřáckou zátěží aspoň 20 balíčkoroků: nízkodávkové CT, další podle výsledku</td><td data-l="Podrobnosti">20 balíčkoroků = 1 krabička denně po 20 let. Do programu vás pošle praktický nebo plicní lékař.</td></tr>
+            <tr><td data-l="Co">Játra (ultrazvuk)</td><td data-l="Jak často">jen při cirhóze nebo chronické hepatitidě B či C, každých 6 až 12 měsíců</td><td data-l="Podrobnosti">Ultrazvuk často doplní krevní test (AFP). Zeptejte se lékaře, zda se vás týká.</td></tr>
           </tbody>
         </table>
       </div>
+      <p class="sexkey"><span class="sw f"></span>pouze ženy <span class="sw m"></span>pouze muži</p>
     </div>
   </section>
   <section class="band soft">
     <div class="wrap">
       <h2>Podle transplantovaného orgánu</h2>
-      <p class="lead">Ke každému orgánu jedna věc navíc, která vám pomůže mít zdraví pod kontrolou.</p>
+      <p class="lead">Ke každému orgánu jedna věc navíc, která vám pomůže mít zdraví pod kontrolou. Klikněte na svůj orgán.</p>
       <div class="cols">
-        <div><h3><a class="hlink" href="#ledvina">Ledvina</a></h3><p>Všímejte si moči: pokud v ní uvidíte krev, ozvěte se. Vlastní ledviny zůstávají v těle; při vyšším riziku lze zvážit jejich kontrolu ultrazvukem.</p></div>
-        <div><h3><a class="hlink" href="#jatra">Játra</a></h3><p>Novým játrům nejvíc pomůžete bez alkoholu. Pokud máte primární sklerozující cholangitidu (PSC), pravidelná kolonoskopie zachytí změny včas.</p></div>
-        <div><h3><a class="hlink" href="#srdce">Srdce</a></h3><p>Kůže si zaslouží pozornost: krém SPF 50+ každý den a kožní lékař pravidelně už od prvního roku.</p></div>
-        <div><h3>Plíce</h3><p>Nejvíc uděláte tím, že nekouříte a chráníte kůži před sluncem. Po transplantaci jedné plíce tým sleduje i tu vlastní.</p></div>
+        <div><h3><a class="hlink" href="#ledvina">Ledvina</a></h3><p>Všímejte si moči: pokud v ní uvidíte krev, ozvěte se. Vlastní ledviny zůstávají v těle; při vyšším riziku lze zvážit jejich kontrolu ultrazvukem.</p><a class="more" href="#ledvina">Otevřít stránku →</a></div>
+        <div><h3><a class="hlink" href="#jatra">Játra</a></h3><p>Novým játrům nejvíc pomůžete bez alkoholu. Pokud máte primární sklerozující cholangitidu (PSC), pravidelná kolonoskopie zachytí změny včas.</p><a class="more" href="#jatra">Otevřít stránku →</a></div>
+        <div><h3><a class="hlink" href="#srdce">Srdce</a></h3><p>Kůže si zaslouží pozornost: krém SPF 50+ každý den a kožní lékař pravidelně už od prvního roku.</p><a class="more" href="#srdce">Otevřít stránku →</a></div>
+        <div><h3><a class="hlink" href="#plice">Plíce</a></h3><p>Nejvíc uděláte tím, že nekouříte a chráníte kůži před sluncem. Po transplantaci jedné plíce tým sleduje i tu vlastní.</p><a class="more" href="#plice">Otevřít stránku →</a></div>
       </div>
+    </div>
+  </section>
+  <section class="band" id="objednat">
+    <div class="wrap">
+      <h2>Kde se objednat</h2>
+      <p class="lead">Pacienti s vysokým rizikem budou sledováni přímo v IKEM. Pro ostatní screeningy najdete centra blízko domova tady:</p>
+      <ul class="centers">
+        <li><a href="https://www.kolorektum.cz/centra/">Kolonoskopie →</a><br><span class="note">kolorektum.cz</span></li>
+        <li><a href="https://www.mamo.cz/centra/">Mamografie →</a><br><span class="note">mamo.cz</span></li>
+        <li><a href="https://www.prostascreening.cz/centra/">Prostata (urologie, magnetická rezonance) →</a><br><span class="note">prostascreening.cz</span></li>
+        <li><a href="https://www.prevenceproplice.cz/centra/">CT plic →</a><br><span class="note">prevenceproplice.cz</span></li>
+      </ul>
+      <p style="margin-top:16px">Přehled všech screeningových programů v Česku má <a href="https://nsc.uzis.cz/">Národní screeningové centrum</a>.</p>
     </div>
   </section>
   <section class="band soft" id="samovysetreni">
@@ -1155,13 +1268,15 @@ footer a{color:var(--blush);text-decoration:underline}
       <div>
         <h2>Samovyšetření prsu</h2>
         <p>Jednou měsíčně, nejlépe pár dní po menstruaci. Nejdřív se podívejte do zrcadla, jestli se nezměnil tvar prsu, kůže nebo bradavka. Pak prs i podpaží prohmatejte bříšky prstů.</p>
+        <div class="vid" data-yt="mRhH9Rj3DGk" data-t="Samovyšetření prsu (LOONO)"><a class="vbtn" href="https://www.youtube.com/watch?v=mRhH9Rj3DGk"><span>Video: samovyšetření prsu (LOONO)</span></a></div>
       </div>
       <div>
         <h2>Samovyšetření varlat</h2>
         <p>Jednou měsíčně, nejlépe po teplé sprše. Podívejte se, jestli se nezměnila velikost nebo tvar, a každé varle jemně promněte mezi prsty. Hledejte bulku, zatvrdnutí nebo pocit tíhy.</p>
+        <div class="vid" data-yt="akzzD2O9QTU" data-t="Samovyšetření varlat (LOONO)"><a class="vbtn" href="https://www.youtube.com/watch?v=akzzD2O9QTU"><span>Video: samovyšetření varlat (LOONO)</span></a></div>
       </div>
     </div>
-    <div class="wrap"><p class="note">Když něco nahmatáte, nepanikařte. Většina bulek není nádor, ale ukažte ji lékaři.</p></div>
+    <div class="wrap"><p class="note">Když něco nahmatáte, nepanikařte. Většina bulek není nádor, ale ukažte ji lékaři. Celý návod najdete na <a href="https://www.loono.cz/prevence/samovysetreni">loono.cz</a>.</p></div>
   </section>
 </section>
 
@@ -1180,7 +1295,7 @@ footer a{color:var(--blush);text-decoration:underline}
   <section class="band">
     <div class="wrap">
       <div class="steps">
-        <div class="step"><div class="n">1</div><div><h3><a class="hlink" href="#alkohol">Omezte alkohol</a></h3><p>Zvyšuje riziko nádorů jater, jícnu, úst a prsu. Nejlepší je nepít vůbec; po transplantaci jater to platí vždy.</p></div></div>
+        <div class="step"><div class="n">1</div><div><h3><a class="hlink" href="#alkohol">Omezte alkohol</a></h3><p>Zvyšuje riziko nádorů jater, jícnu, úst a prsu. Nejlepší je nepít vůbec. Pokud to nejde, pijte co nejméně. Po transplantaci jater platí úplná abstinence.</p></div></div>
         <div class="step"><div class="n">2</div><div><h3><a class="hlink" href="#pohyb">Hýbejte se</a></h3><p>Pravidelný pohyb zlepšuje kondici, náladu i kvalitu života. S rozsahem a typem pohybu vám poradí tým, sporty proberte hlavně na kontrolách po 6 a 12 měsících.</p></div></div>
         <div class="step"><div class="n">3</div><div><h3><a class="hlink" href="#pohyb">Hlídejte váhu</a></h3><p>Imunosupresiva mohou zvyšovat váhu, cukr i tlak. Hodně zeleniny a vlákniny, málo uzenin a zpracovaného masa.</p></div></div>
         <div class="step"><div class="n">4</div><div><h3>Užívejte léky přesně podle plánu</h3><p>Dávku imunosupresiv si nikdy neměňte sami. Pokud se objeví nádor, léčbu upraví váš tým.</p></div></div>
@@ -1199,17 +1314,17 @@ footer a{color:var(--blush);text-decoration:underline}
     <div class="wrap">
       <ol>
         <li><a href="https://doi.org/10.1016/j.ajt.2026.07.033">AST IDCOP: Vaccination and Safe Living Strategies for SOT Candidates and Recipients. Am J Transplant 2026.</a></li>
-        <li><a href="https://onlinelibrary.wiley.com/doi/10.1002/ijc.70529">Timm S. a kol.: HPV-Related Cancers in SOT Recipients. Int J Cancer 2026.</a></li>
-        <li><a href="https://academic.oup.com/cid/article/73/3/e661/6054974">Boey L. a kol.: 9-valent HPV vaccine in SOT recipients. Clin Infect Dis 2021.</a></li>
+        <li><a href="https://onlinelibrary.wiley.com/doi/10.1002/ijc.70529">Timm S. et al.: HPV-Related Cancers in SOT Recipients. Int J Cancer 2026.</a></li>
+        <li><a href="https://academic.oup.com/cid/article/73/3/e661/6054974">Boey L. et al.: 9-valent HPV vaccine in SOT recipients. Clin Infect Dis 2021.</a></li>
         <li><a href="https://doi.org/10.1111/ctr.13563">AST IDCOP: Vaccination of SOT candidates and recipients. Clin Transplant 2019.</a></li>
         <li><a href="https://immunisationhandbook.health.gov.au/node/929">Australian Immunisation Handbook: Recommendations for vaccination before and after solid organ transplant.</a></li>
         <li><a href="https://vakcinace.eu/storage/files/3/doporuceni_a_stanoviska/2025/ockovani-proti-hpv.pdf">Česká vakcinologická společnost ČLS JEP: Doporučení k očkování proti HPV. 2025.</a></li>
         <li><a href="https://pubmed.ncbi.nlm.nih.gov/31077438">AST IDCOP: HPV infection in SOT recipients. Clin Transplant 2019.</a></li>
-        <li><a href="https://pubmed.ncbi.nlm.nih.gov/22045767/">Engels EA a kol. Spectrum of cancer risk among US solid organ transplant recipients. JAMA 2011.</a></li>
-        <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Andersson+C+JAMA+Netw+Open+2026+solid+organ+transplant+cancer+incidence">Andersson C a kol. Cancer incidence after solid organ transplant by organ type and time since transplant (registr UNOS). JAMA Netw Open 2026.</a></li>
+        <li><a href="https://doi.org/10.1001/jama.2011.1592">Engels EA et al. Spectrum of cancer risk among US solid organ transplant recipients. JAMA 2011.</a></li>
+        <li><a href="https://doi.org/10.1001/jamanetworkopen.2026.31027">Andersson C et al. Cancer incidence after solid organ transplant by organ type and time since transplant (registr UNOS). JAMA Netw Open 2026.</a></li>
         <li><a href="https://pubmed.ncbi.nlm.nih.gov/38297406/">IANS: Consensus guidelines for anal cancer screening. Int J Cancer 2024.</a></li>
-        <li><a href="https://www.pubmed.gov/30907775/">Moscicki AB a kol. Cervical cancer screening in immunosuppressed women without HIV. 2019.</a></li>
-        <li><a href="https://frontierspartnerships.org/journals/transplant-international/articles/10.1111/tri.13520/full">Crow LD a kol. Skin cancer screening for SOT recipients, Delphi consensus. Transpl Int 2019.</a></li>
+        <li><a href="https://www.pubmed.gov/30907775/">Moscicki AB et al. Cervical cancer screening in immunosuppressed women without HIV. 2019.</a></li>
+        <li><a href="https://frontierspartnerships.org/journals/transplant-international/articles/10.1111/tri.13520/full">Crow LD et al. Skin cancer screening for SOT recipients, Delphi consensus. Transpl Int 2019.</a></li>
         <li><a href="https://gi.org/journals-publications/ebgi/sierra_duong_jun2026/">AASLD/AST: Adult liver transplantation, non-graft-related complications. 2025.</a></li>
         <li><a href="https://www.mcgill.ca/spot/article/exercise-solid-organ-transplant-candidates-and-recipients">CST + CAN-RESTORE: Exercise for SOT candidates and recipients. 2019.</a></li>
         <li><a href="https://tts.org/kdigo/downloads/kdigo/KDIGO_KidneyTxGuideline.pdf">KDIGO: Care of kidney transplant recipients. 2009.</a></li>
@@ -1240,17 +1355,19 @@ footer a{color:var(--blush);text-decoration:underline}
 {
   const views=[...document.querySelectorAll('[data-view]')];
   const names=views.map(v=>v.dataset.view);
-  const sub={hpv:'ockovani',plan:'uvod',samovysetreni:'prohlidky'};
+  const sub={hpv:'ockovani',plan:'uvod',samovysetreni:'prohlidky',styl:'uvod',screening:'uvod',infekce:'uvod',objednat:'prohlidky'};
   const show=()=>{
     const h=(location.hash||'#uvod').slice(1);
     const name=names.includes(h)?h:(sub[h]||'uvod');
     views.forEach(v=>v.classList.toggle('on',v.dataset.view===name));
     document.querySelectorAll('nav.top .links a').forEach(a=>{if(a.getAttribute('href')==='#'+name)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+    const nav=document.querySelector('nav.top');if(nav)document.documentElement.style.scrollPaddingTop=(nav.offsetHeight+12)+'px';
     const target=sub[h]?document.getElementById(h):null;
     if(target)target.scrollIntoView();else window.scrollTo(0,0);
   };
   window.addEventListener('hashchange',show);
   show();
+  if(/github\.io$/.test(location.hostname))document.querySelectorAll('.vid[data-yt]').forEach(v=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+v.dataset.yt;f.title=v.dataset.t;f.loading='lazy';f.allow='encrypted-media; picture-in-picture';f.allowFullscreen=true;v.appendChild(f)});
 
   const months=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
   const rows=[
@@ -1258,7 +1375,7 @@ footer a{color:var(--blush);text-decoration:underline}
     {n:'Kožní lékař',c:'#e70000',m:[3],l:'kožní lékař, 1× ročně',t:'<b>1× ročně</b>, po kožním nádoru častěji. Kožní nádory jsou po transplantaci nejčastější a dobře se léčí, když se zachytí brzy.'},
     {n:'Gynekolog',c:'#9b7fb8',m:[5],l:'gynekolog, 1× ročně',t:'<b>Prohlídka 1× ročně</b>, cytologie a HPV test každé 1 až 3 roky. Zachytí změny na děložním hrdle dávno před nádorem.'},
     {n:'Zubař',c:'#1d1d22',m:[2,8],l:'zubař, 2× ročně',t:'<b>2× ročně.</b> Zubař zkontroluje i sliznici úst, kde se mohou objevit změny.'},
-    {n:'Screening',c:'#c40000',m:[10],l:'screening dle národních programů',t:'<b>Podle národních programů:</b> tlusté střevo, prs, děložní hrdlo, u kuřáků plíce. Termín vám řekne praktický lékař.'},
+    {n:'Screening',c:'#c40000',m:[10],l:'screeningy podle věku',t:'<b>Podle věku:</b> tlusté střevo a prs od 45 let, prostata 50 až 69 let, u kuřáků plíce. Termín vám řekne praktický lékař.'},
     {n:'Chřipka',c:'#b8c8d9',m:[10],l:'očkování proti chřipce, na podzim',t:'<b>Každý podzim.</b> Inaktivovaná vakcína je po transplantaci bezpečná a chrání před těžkým průběhem.'}
   ];
   document.querySelectorAll('.grid').forEach(g=>{g.innerHTML='<div></div>'+months.map(m=>'<div class="m">'+m+'</div>').join('')+rows.map((r,ri)=>'<div class="r" tabindex="0" data-i="'+ri+'">'+r.n+'</div>'+months.map((_,i)=>{const on=r.m.includes(i+1);const prev=r.m.includes(i);return '<div class="cell'+(on?' on':'')+(on&&prev?' join-l':'')+'" data-i="'+ri+'" style="--c:'+r.c+'"></div>'}).join('')).join('');
